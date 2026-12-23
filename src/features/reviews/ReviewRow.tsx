@@ -27,7 +27,8 @@ export function ReviewRow({ candidate, onPress }: { candidate: Candidate; onPres
   const { colors } = useTheme();
   const name = surahName(candidate.surahId, appLanguage());
   const range = ayahRangeLabel(candidate.span);
-  const reason = t(`reviews.reason.${candidate.reason}`);
+  // Never reviewed: the band's word already says so.
+  const reason = candidate.reason === 'baseline' ? null : t(`reviews.reason.${candidate.reason}`);
   const visual: RegionVisual =
     candidate.strength === null ? 'unassessed' : bandOf(candidate.strength);
   const material = heartMaterials(colors)[visual];
@@ -38,7 +39,9 @@ export function ReviewRow({ candidate, onPress }: { candidate: Candidate; onPres
     <Tap
       feedback="wash"
       accessibilityRole="button"
-      accessibilityLabel={`${name} ${range}. ${reason}. ${t(`bands.${visual}`)}`}
+      accessibilityLabel={[`${name} ${range}`, reason, t(`bands.${visual}`)]
+        .filter(Boolean)
+        .join('. ')}
       onPress={onPress}
       style={styles.row}
     >
@@ -50,9 +53,11 @@ export function ReviewRow({ candidate, onPress }: { candidate: Candidate; onPres
             {range}
           </Text>
         </View>
-        <Text variant="caption" tone="ink2">
-          {reason}
-        </Text>
+        {reason && (
+          <Text variant="caption" tone="ink2">
+            {reason}
+          </Text>
+        )}
       </View>
       <Text variant="caption" tone="ink2">
         {t(`bands.${visual}`)}

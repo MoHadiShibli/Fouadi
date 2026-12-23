@@ -582,7 +582,8 @@ export function ReviewsWidget({
   const rows = suggested.map((candidate, index) => {
     const name = surahName(candidate.surahId, appLanguage());
     const range = ayahRangeLabel(candidate.span);
-    const reason = t(`reviews.reason.${candidate.reason}`);
+    // Never reviewed: the band's word already says so.
+    const reason = candidate.reason === 'baseline' ? null : t(`reviews.reason.${candidate.reason}`);
     const visual: RegionVisual =
       candidate.strength === null ? 'unassessed' : bandOf(candidate.strength);
     const material = materials[visual];
@@ -600,7 +601,7 @@ export function ReviewsWidget({
         <FlexWidget style={{ flexDirection: 'row', alignItems: 'flex-end', flexGap: space.sm }}>
           {rtl ? nameLine.reverse() : nameLine}
         </FlexWidget>
-        <Words text={reason} role="caption" tint={colors.ink2} align={align} />
+        {reason && <Words text={reason} role="caption" tint={colors.ink2} align={align} />}
       </FlexWidget>
     );
     const band = <Words key="band" text={t(`bands.${visual}`)} role="caption" tint={colors.ink2} />;
@@ -620,7 +621,9 @@ export function ReviewsWidget({
         key={`${candidate.span.from}-${candidate.span.to}`}
         clickAction="OPEN_URI"
         clickActionData={{ uri: logUri([candidate.span]) }}
-        accessibilityLabel={`${name} ${range}. ${reason}. ${t(`bands.${visual}`)}`}
+        accessibilityLabel={[`${name} ${range}`, reason, t(`bands.${visual}`)]
+          .filter(Boolean)
+          .join('. ')}
         style={{
           width: 'match_parent',
           height: rowHeight,

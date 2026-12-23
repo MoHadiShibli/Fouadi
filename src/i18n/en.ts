@@ -1039,7 +1039,6 @@ export const en: typeof ar = {
       overdue: 'Overdue for review',
       due: 'Due for review',
       routine: 'Routine review',
-      baseline: 'Not reviewed in the app yet',
     },
   },
   guide: {
