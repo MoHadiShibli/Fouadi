@@ -19,7 +19,7 @@
 
 ## العربية
 
-فؤادي لمتابعة حفظ القرآن ومراجعته، بالعربية والإنجليزية.
+فؤادي وقف لوجه الله تعالى، لمتابعة حفظ القرآن ومراجعته، بالعربية والإنجليزية.
 
 - **سجّل حفظك ومراجعتك:** اختر الآيات وعدد الأخطاء، فتظهر لك قوة حفظ كل سورة، وما حان موعد مراجعته.
 - **القلب:** سور القرآن كلها في قلب واحد، تتلوّن كل سورة فيه بحسب قوة حفظها.
@@ -47,7 +47,8 @@
 
 ## English
 
-فؤادي (Fouadi, "my heart") is for keeping up what you memorize of the Qur'an, in Arabic and English.
+فؤادي (Fouadi, "my heart") is a waqf for the sake of Allah, for keeping up what you memorize of the
+Qur'an, in Arabic and English.
 
 - **Log what you recite:** choose the ayat and the number of mistakes, and see how strong each surah is
   and what is due for review.

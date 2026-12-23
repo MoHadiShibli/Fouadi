@@ -339,7 +339,8 @@ li {
   max-width: 27rem;
 }
 
-.part p {
+.part p,
+.end h2 + p {
   margin-top: 0.5rem;
   font-size: 1.25rem;
   color: var(--ink2);
@@ -359,6 +360,11 @@ li {
 .end {
   margin-top: 8rem;
   text-align: center;
+}
+
+/* «for the sake of Allah» stays on one line of a narrow phone. */
+.end h2 {
+  font-size: min(2.125rem, 8.6vw);
 }
 
 footer {
