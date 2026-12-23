@@ -1,6 +1,19 @@
 # Contributing
 
-Thank you for helping فؤادي. Write in Arabic or English, whichever is easier for you.
+<div align="center">
+
+﴿وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ﴾
+
+المائدة، آية ٢
+
+فؤادي وقف لوجه الله تعالى، فشارك فيه بما تيسّر لك، جزاك الله خيرًا.
+
+</div>
+
+"And cooperate in righteousness and piety."
+
+Fouadi is a waqf for the sake of Allah. Help with it in whatever way you can, and may Allah reward
+you. Write in Arabic or English, whichever is easier for you.
 
 ## Reporting and suggesting
 
