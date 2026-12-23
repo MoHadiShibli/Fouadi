@@ -150,7 +150,7 @@ async function main() {
       `\nBuilt and checked: ${out}`,
       ...sums.map((sum) => `  ${sum}`),
       '\nAfter the checks on the phone, a draft on GitHub, which nobody sees until it is published:',
-      `  gh release create v${version} --target ${read('git rev-parse HEAD')} --draft${version.includes('-') ? ' --prerelease' : ''} --title "فؤادي ${version}" --notes-file "${out}/NOTES.md" ${uploads}`,
+      `  gh release create v${version} --target ${read('git rev-parse HEAD')} --draft${version.includes('-') ? ' --prerelease' : ''} --title "Fouadi ${version}" --notes-file "${out}/NOTES.md" ${uploads}`,
     ].join('\n'),
   );
 }
