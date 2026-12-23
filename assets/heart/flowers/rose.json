@@ -1,0 +1,380 @@
+[
+ {
+  "id": "0.1",
+  "kind": "spray",
+  "rect": [
+   1124,
+   781,
+   667,
+   726
+  ],
+  "base": [
+   633.3,
+   107.4
+  ],
+  "angle": 2.569,
+  "reach": 721.6,
+  "bare": 193.6,
+  "bloom": 0.532,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "rose"
+ },
+ {
+  "id": "0.2",
+  "kind": "spray",
+  "rect": [
+   0,
+   0,
+   962,
+   1051
+  ],
+  "base": [
+   942.2,
+   933.8
+  ],
+  "angle": -2.499,
+  "reach": 1129.2,
+  "bare": 177.7,
+  "bloom": 0.541,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "rose"
+ },
+ {
+  "id": "0.3-m",
+  "kind": "spray",
+  "rect": [
+   0,
+   1054,
+   1121,
+   540
+  ],
+  "base": [
+   1128.0,
+   208.3
+  ],
+  "angle": 3.085,
+  "reach": 1098.2,
+  "bare": 203.0,
+  "bloom": 0.548,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "rose"
+ },
+ {
+  "id": "0.4",
+  "kind": "spray",
+  "rect": [
+   1124,
+   1510,
+   701,
+   503
+  ],
+  "base": [
+   337.3,
+   485.4
+  ],
+  "angle": -1.484,
+  "reach": 472.3,
+  "bare": 112.5,
+  "bloom": 0.502,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "rose"
+ },
+ {
+  "id": "0.5-m",
+  "kind": "spray",
+  "rect": [
+   965,
+   0,
+   649,
+   778
+  ],
+  "base": [
+   342.6,
+   728.2
+  ],
+  "angle": 4.603,
+  "reach": 719.6,
+  "bare": 139.7,
+  "bloom": 0.604,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "rose"
+ },
+ {
+  "id": "2.0-m",
+  "kind": "spray",
+  "rect": [
+   0,
+   1597,
+   507,
+   443
+  ],
+  "base": [
+   488.4,
+   147.8
+  ],
+  "angle": 2.889,
+  "reach": 476.2,
+  "bare": 75.6,
+  "bloom": 0.927,
+  "size": 0.45,
+  "own_sheet": 2,
+  "flower": "rose"
+ },
+ {
+  "id": "2.2",
+  "kind": "spray",
+  "rect": [
+   1828,
+   1469,
+   415,
+   444
+  ],
+  "base": [
+   266.0,
+   427.5
+  ],
+  "angle": -1.827,
+  "reach": 412.5,
+  "bare": 59.3,
+  "bloom": 0.92,
+  "size": 0.45,
+  "own_sheet": 2,
+  "flower": "rose"
+ },
+ {
+  "id": "2.3",
+  "kind": "spray",
+  "rect": [
+   2246,
+   1469,
+   397,
+   446
+  ],
+  "base": [
+   104.7,
+   429.5
+  ],
+  "angle": -1.203,
+  "reach": 424.3,
+  "bare": 69.4,
+  "bloom": 0.85,
+  "size": 0.45,
+  "own_sheet": 2,
+  "flower": "rose"
+ },
+ {
+  "id": "2.3-m",
+  "kind": "spray",
+  "rect": [
+   2646,
+   956,
+   397,
+   446
+  ],
+  "base": [
+   292.3,
+   429.5
+  ],
+  "angle": 4.344,
+  "reach": 424.3,
+  "bare": 69.4,
+  "bloom": 0.85,
+  "size": 0.45,
+  "own_sheet": 2,
+  "flower": "rose"
+ },
+ {
+  "id": "2.4-m",
+  "kind": "spray",
+  "rect": [
+   510,
+   1597,
+   458,
+   406
+  ],
+  "base": [
+   439.5,
+   184.3
+  ],
+  "angle": 3.045,
+  "reach": 427.7,
+  "bare": 77.1,
+  "bloom": 0.882,
+  "size": 0.45,
+  "own_sheet": 2,
+  "flower": "rose"
+ },
+ {
+  "id": "2.5",
+  "kind": "spray",
+  "rect": [
+   2134,
+   0,
+   545,
+   475
+  ],
+  "base": [
+   522.9,
+   231.6
+  ],
+  "angle": -3.125,
+  "reach": 505.8,
+  "bare": 89.0,
+  "bloom": 0.857,
+  "size": 0.45,
+  "own_sheet": 2,
+  "flower": "rose"
+ },
+ {
+  "id": "2.5-m",
+  "kind": "spray",
+  "rect": [
+   2134,
+   478,
+   545,
+   475
+  ],
+  "base": [
+   522.9,
+   243.4
+  ],
+  "angle": 3.125,
+  "reach": 505.8,
+  "bare": 89.0,
+  "bloom": 0.857,
+  "size": 0.45,
+  "own_sheet": 2,
+  "flower": "rose"
+ },
+ {
+  "id": "1.1",
+  "kind": "buds",
+  "rect": [
+   1617,
+   0,
+   514,
+   545
+  ],
+  "base": [
+   259.8,
+   523.7
+  ],
+  "angle": -1.595,
+  "reach": 505.0,
+  "bare": 55.4,
+  "bloom": 0.072,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "rose"
+ },
+ {
+  "id": "1.2",
+  "kind": "buds",
+  "rect": [
+   2682,
+   0,
+   358,
+   395
+  ],
+  "base": [
+   342.0,
+   199.1
+  ],
+  "angle": -3.054,
+  "reach": 337.0,
+  "bare": 35.3,
+  "bloom": 0.062,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "rose"
+ },
+ {
+  "id": "3.1",
+  "kind": "buds",
+  "rect": [
+   2646,
+   1405,
+   260,
+   631
+  ],
+  "base": [
+   115.3,
+   616.7
+  ],
+  "angle": -1.515,
+  "reach": 606.3,
+  "bare": 104.6,
+  "bloom": 0.095,
+  "size": 1.0,
+  "own_sheet": 3,
+  "flower": "rose"
+ },
+ {
+  "id": "3.2",
+  "kind": "buds",
+  "rect": [
+   1794,
+   548,
+   304,
+   611
+  ],
+  "base": [
+   158.0,
+   595.0
+  ],
+  "angle": -1.562,
+  "reach": 584.1,
+  "bare": 166.1,
+  "bloom": 0.121,
+  "size": 1.0,
+  "own_sheet": 3,
+  "flower": "rose"
+ },
+ {
+  "id": "3.2-m",
+  "kind": "buds",
+  "rect": [
+   1794,
+   1162,
+   611,
+   304
+  ],
+  "base": [
+   595.0,
+   158.0
+  ],
+  "angle": 3.132,
+  "reach": 584.1,
+  "bare": 166.1,
+  "bloom": 0.121,
+  "size": 1.0,
+  "own_sheet": 3,
+  "flower": "rose"
+ },
+ {
+  "id": "1.4",
+  "kind": "leaves",
+  "rect": [
+   2682,
+   398,
+   340,
+   314
+  ],
+  "base": [
+   136.5,
+   300.4
+  ],
+  "angle": -1.36,
+  "reach": 290.4,
+  "bare": 29.5,
+  "bloom": 0.001,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "rose"
+ }
+]

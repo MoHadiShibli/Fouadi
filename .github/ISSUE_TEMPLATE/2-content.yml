@@ -1,0 +1,72 @@
+name: تصحيح في المحتوى / Content correction
+description: خطأ في الآيات أو معانيها أو تلاوتها / A mistake in the ayat, their meanings or their recitation
+labels: [content]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: السورة والآية
+      description: Surah and ayah
+      placeholder: البقرة، آية ٥
+    validations:
+      required: true
+  - type: dropdown
+    id: print
+    attributes:
+      label: المصحف
+      description: The print, or the script of the text view
+      options:
+        - المدينة ١٤٤١ / Madinah 1441
+        - المدينة ١٤٠٥ / Madinah 1405
+        - المدينة ١٤٢١ / Madinah 1421
+        - النص العثماني / Uthmani text
+        - النص الهندي / IndoPak text
+        - في صفحة أخرى / On another page
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: أين الخطأ؟
+      description: Where is the mistake?
+      options:
+        - نص الآية / The ayah's text
+        - لون التجويد / A tajweed colour
+        - معنى كلمة أو جذرها / A word's meaning or root
+        - التفسير / Tafsir
+        - الترجمة / Translation
+        - المتشابهات / Similar ayat
+        - التلاوة / Recitation
+        - حديث أو ذكر / A hadith or dhikr
+        - غير ذلك / Something else
+    validations:
+      required: true
+  - type: textarea
+    id: shown
+    attributes:
+      label: ما الذي يظهر لك، وما الصواب؟
+      description: |
+        صورة الشاشة تفيد كثيرًا.
+
+        What do you see, and what should it be? A picture of the screen helps.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: المرجع
+      description: |
+        المصحف المطبوع أو الكتاب الذي وجدت فيه الصواب، ورقم الصفحة إن أمكن.
+
+        The printed mushaf or book that has it right, with the page number if you can.
+  - type: input
+    id: version
+    attributes:
+      label: إصدار فؤادي
+      description: |
+        تجده في آخر صفحة الإعدادات.
+
+        Fouadi's version, at the foot of Settings.
+      placeholder: 1.0.0-beta.1
+    validations:
+      required: true

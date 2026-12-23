@@ -1,0 +1,19 @@
+name: اقتراح / Idea
+description: فكرة تعينك على الحفظ أو المراجعة / Something that would help you memorize or review
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: ما الذي تحتاج إليه؟
+      description: |
+        ومتى تحتاج إليه في حفظك أو مراجعتك؟
+
+        What do you need, and when in your memorizing or reviewing?
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: كيف تفعل ذلك الآن؟
+      description: How do you manage without it?

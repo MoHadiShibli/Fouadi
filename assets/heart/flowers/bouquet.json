@@ -1,0 +1,695 @@
+[
+ {
+  "id": "0.0",
+  "kind": "spray",
+  "rect": [
+   2270,
+   863,
+   407,
+   301
+  ],
+  "base": [
+   385.8,
+   148.5
+  ],
+  "angle": 3.129,
+  "reach": 363.0,
+  "bare": 48.2,
+  "bloom": 0.62,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "0.1",
+  "kind": "spray",
+  "rect": [
+   1745,
+   0,
+   575,
+   312
+  ],
+  "base": [
+   504.1,
+   289.8
+  ],
+  "angle": -2.472,
+  "reach": 495.1,
+  "bare": 68.0,
+  "bloom": 0.563,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "0.2",
+  "kind": "spray",
+  "rect": [
+   2813,
+   0,
+   246,
+   541
+  ],
+  "base": [
+   227.5,
+   490.4
+  ],
+  "angle": -2.026,
+  "reach": 477.9,
+  "bare": 28.5,
+  "bloom": 0.488,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "0.4",
+  "kind": "spray",
+  "rect": [
+   1620,
+   962,
+   647,
+   290
+  ],
+  "base": [
+   283.2,
+   271.2
+  ],
+  "angle": -1.282,
+  "reach": 394.0,
+  "bare": 48.9,
+  "bloom": 0.589,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "0.5",
+  "kind": "spray",
+  "rect": [
+   1940,
+   1255,
+   310,
+   274
+  ],
+  "base": [
+   66.8,
+   250.0
+  ],
+  "angle": -0.931,
+  "reach": 301.8,
+  "bare": 69.5,
+  "bloom": 0.7,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.5",
+  "kind": "spray",
+  "rect": [
+   2270,
+   1167,
+   315,
+   311
+  ],
+  "base": [
+   216.7,
+   281.5
+  ],
+  "angle": -2.014,
+  "reach": 272.3,
+  "bare": 56.0,
+  "bloom": 0.614,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "2.5",
+  "kind": "spray",
+  "rect": [
+   0,
+   0,
+   783,
+   937
+  ],
+  "base": [
+   369.7,
+   877.4
+  ],
+  "angle": -1.462,
+  "reach": 868.2,
+  "bare": 168.5,
+  "bloom": 0.604,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "rose"
+ },
+ {
+  "id": "4.2",
+  "kind": "spray",
+  "rect": [
+   1279,
+   0,
+   463,
+   496
+  ],
+  "base": [
+   296.9,
+   478.2
+  ],
+  "angle": -1.827,
+  "reach": 462.3,
+  "bare": 66.4,
+  "bloom": 0.92,
+  "size": 0.45,
+  "own_sheet": 2,
+  "flower": "rose"
+ },
+ {
+  "id": "4.3",
+  "kind": "spray",
+  "rect": [
+   1168,
+   904,
+   449,
+   504
+  ],
+  "base": [
+   118.5,
+   485.2
+  ],
+  "angle": -1.203,
+  "reach": 478.8,
+  "bare": 78.3,
+  "bloom": 0.85,
+  "size": 0.45,
+  "own_sheet": 2,
+  "flower": "rose"
+ },
+ {
+  "id": "6.1",
+  "kind": "spray",
+  "rect": [
+   2680,
+   926,
+   373,
+   265
+  ],
+  "base": [
+   270.4,
+   253.2
+  ],
+  "angle": -2.066,
+  "reach": 300.4,
+  "bare": 35.0,
+  "bloom": 0.702,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "anemone"
+ },
+ {
+  "id": "6.4",
+  "kind": "spray",
+  "rect": [
+   786,
+   500,
+   607,
+   401
+  ],
+  "base": [
+   295.9,
+   384.6
+  ],
+  "angle": -1.46,
+  "reach": 402.1,
+  "bare": 68.1,
+  "bloom": 0.626,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "anemone"
+ },
+ {
+  "id": "6.5",
+  "kind": "spray",
+  "rect": [
+   2711,
+   544,
+   329,
+   379
+  ],
+  "base": [
+   313.7,
+   189.1
+  ],
+  "angle": -3.123,
+  "reach": 304.1,
+  "bare": 68.0,
+  "bloom": 0.638,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "anemone"
+ },
+ {
+  "id": "8.0",
+  "kind": "spray",
+  "rect": [
+   1620,
+   499,
+   412,
+   460
+  ],
+  "base": [
+   326.1,
+   442.7
+  ],
+  "angle": -2.017,
+  "reach": 482.4,
+  "bare": 83.8,
+  "bloom": 0.472,
+  "size": 1.0,
+  "own_sheet": 2,
+  "flower": "anemone"
+ },
+ {
+  "id": "8.3",
+  "kind": "spray",
+  "rect": [
+   577,
+   1547,
+   632,
+   470
+  ],
+  "base": [
+   304.9,
+   452.7
+  ],
+  "angle": -1.559,
+  "reach": 437.6,
+  "bare": 84.1,
+  "bloom": 0.204,
+  "size": 1.0,
+  "own_sheet": 2,
+  "flower": "anemone"
+ },
+ {
+  "id": "8.5",
+  "kind": "spray",
+  "rect": [
+   2342,
+   0,
+   468,
+   346
+  ],
+  "base": [
+   445.6,
+   181.3
+  ],
+  "angle": -3.116,
+  "reach": 427.4,
+  "bare": 75.9,
+  "bloom": 0.571,
+  "size": 1.0,
+  "own_sheet": 2,
+  "flower": "anemone"
+ },
+ {
+  "id": "10.5",
+  "kind": "spray",
+  "rect": [
+   786,
+   0,
+   490,
+   497
+  ],
+  "base": [
+   192.1,
+   476.8
+  ],
+  "angle": -1.36,
+  "reach": 513.6,
+  "bare": 107.9,
+  "bloom": 0.643,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "almond"
+ },
+ {
+  "id": "13.0",
+  "kind": "spray",
+  "rect": [
+   0,
+   1624,
+   572,
+   367
+  ],
+  "base": [
+   552.1,
+   177.4
+  ],
+  "angle": 3.137,
+  "reach": 535.8,
+  "bare": 97.7,
+  "bloom": 0.758,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "13.3",
+  "kind": "spray",
+  "rect": [
+   2035,
+   315,
+   304,
+   545
+  ],
+  "base": [
+   100.6,
+   529.0
+  ],
+  "angle": -1.417,
+  "reach": 519.9,
+  "bare": 108.5,
+  "bloom": 0.774,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "13.4",
+  "kind": "spray",
+  "rect": [
+   0,
+   940,
+   574,
+   681
+  ],
+  "base": [
+   554.0,
+   413.8
+  ],
+  "angle": -2.872,
+  "reach": 627.5,
+  "bare": 159.3,
+  "bloom": 0.776,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "13.5",
+  "kind": "spray",
+  "rect": [
+   1212,
+   1411,
+   443,
+   489
+  ],
+  "base": [
+   158.6,
+   472.3
+  ],
+  "angle": -1.33,
+  "reach": 493.0,
+  "bare": 87.6,
+  "bloom": 0.772,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "0.20",
+  "kind": "buds",
+  "rect": [
+   1212,
+   1903,
+   199,
+   130
+  ],
+  "base": [
+   172.2,
+   87.6
+  ],
+  "angle": -2.992,
+  "reach": 149.2,
+  "bare": 55.1,
+  "bloom": 0.491,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "0.21",
+  "kind": "buds",
+  "rect": [
+   1396,
+   499,
+   221,
+   150
+  ],
+  "base": [
+   194.1,
+   83.4
+  ],
+  "angle": -3.074,
+  "reach": 171.2,
+  "bare": 48.1,
+  "bloom": 0.45,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.7",
+  "kind": "buds",
+  "rect": [
+   1658,
+   1255,
+   259,
+   226
+  ],
+  "base": [
+   226.0,
+   190.7
+  ],
+  "angle": -2.465,
+  "reach": 240.5,
+  "bare": 59.5,
+  "bloom": 0.118,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.8",
+  "kind": "buds",
+  "rect": [
+   2253,
+   1481,
+   301,
+   267
+  ],
+  "base": [
+   31.4,
+   239.6
+  ],
+  "angle": -0.653,
+  "reach": 294.7,
+  "bare": 65.2,
+  "bloom": 0.133,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.21",
+  "kind": "buds",
+  "rect": [
+   2555,
+   1751,
+   224,
+   233
+  ],
+  "base": [
+   201.7,
+   132.5
+  ],
+  "angle": -2.975,
+  "reach": 196.1,
+  "bare": 32.6,
+  "bloom": 0.246,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.23",
+  "kind": "buds",
+  "rect": [
+   1658,
+   1794,
+   273,
+   239
+  ],
+  "base": [
+   177.7,
+   214.1
+  ],
+  "angle": -2.157,
+  "reach": 228.9,
+  "bare": 33.4,
+  "bloom": 0.24,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "3.0",
+  "kind": "buds",
+  "rect": [
+   577,
+   940,
+   588,
+   604
+  ],
+  "base": [
+   563.3,
+   329.2
+  ],
+  "angle": -3.013,
+  "reach": 551.9,
+  "bare": 58.1,
+  "bloom": 0.059,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "rose"
+ },
+ {
+  "id": "7.0",
+  "kind": "buds",
+  "rect": [
+   2588,
+   1194,
+   335,
+   287
+  ],
+  "base": [
+   150.1,
+   272.8
+  ],
+  "angle": -1.473,
+  "reach": 266.2,
+  "bare": 38.8,
+  "bloom": 0.226,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "anemone"
+ },
+ {
+  "id": "7.2-m",
+  "kind": "buds",
+  "rect": [
+   2248,
+   1751,
+   304,
+   258
+  ],
+  "base": [
+   149.0,
+   244.4
+  ],
+  "angle": 4.733,
+  "reach": 242.9,
+  "bare": 36.7,
+  "bloom": 0.178,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "anemone"
+ },
+ {
+  "id": "11.1",
+  "kind": "buds",
+  "rect": [
+   1940,
+   1532,
+   305,
+   261
+  ],
+  "base": [
+   293.3,
+   158.7
+  ],
+  "angle": -2.896,
+  "reach": 283.5,
+  "bare": 39.0,
+  "bloom": 0.49,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "almond"
+ },
+ {
+  "id": "11.2",
+  "kind": "buds",
+  "rect": [
+   2342,
+   349,
+   366,
+   341
+  ],
+  "base": [
+   351.7,
+   79.8
+  ],
+  "angle": 2.733,
+  "reach": 344.0,
+  "bare": 22.0,
+  "bloom": 0.479,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "almond"
+ },
+ {
+  "id": "14.0",
+  "kind": "buds",
+  "rect": [
+   1658,
+   1484,
+   279,
+   307
+  ],
+  "base": [
+   132.0,
+   295.9
+  ],
+  "angle": -1.52,
+  "reach": 290.0,
+  "bare": 26.7,
+  "bloom": 0.323,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "14.1",
+  "kind": "buds",
+  "rect": [
+   1934,
+   1796,
+   258,
+   235
+  ],
+  "base": [
+   246.8,
+   127.9
+  ],
+  "angle": -2.987,
+  "reach": 243.4,
+  "bare": 22.6,
+  "bloom": 0.376,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "bougainvillea"
+ }
+]

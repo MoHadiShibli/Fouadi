@@ -1,0 +1,72 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+example
+
+# generated native folders
+/ios
+/android
+
+# Thmanyah fonts: licence forbids uploading/redistributing the files.
+# Run `npm run fonts:setup` with your own copy from thmanyah.com.
+assets/fonts/thmanyah/
+
+# Local scratch (screenshots, device logs)
+tmp/
+
+# KFGQPC Qur'an fonts: downloaded by `npm run fonts:quran`.
+assets/fonts/kfgqpc/
+
+# The Qur'an content database: built by `npm run quran:content` from tmp/sources/.
+assets/quran/content.db
+assets/quran/content.db.tmp
+
+# Mushaf fonts, built by scripts/content/mushaf_fonts.py from pinned sources
+assets/mushaf/fonts/
+
+# Local Python bytecode from content tooling
+__pycache__/
+
+# Local Expo modules: their Gradle output
+modules/*/android/build/
+
+# Working notes that stay on this computer
+/private/
+CLAUDE.local.md

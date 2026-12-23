@@ -1,0 +1,569 @@
+[
+ {
+  "id": "0.0",
+  "kind": "spray",
+  "rect": [
+   1365,
+   1127,
+   415,
+   561
+  ],
+  "base": [
+   210.2,
+   532.4
+  ],
+  "angle": -1.584,
+  "reach": 501.1,
+  "bare": 66.6,
+  "bloom": 0.62,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "0.3",
+  "kind": "spray",
+  "rect": [
+   1011,
+   645,
+   552,
+   479
+  ],
+  "base": [
+   47.3,
+   8.8
+  ],
+  "angle": 0.931,
+  "reach": 566.3,
+  "bare": 131.1,
+  "bloom": 0.569,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "0.3-m",
+  "kind": "spray",
+  "rect": [
+   1453,
+   0,
+   479,
+   552
+  ],
+  "base": [
+   8.8,
+   47.3
+  ],
+  "angle": 0.64,
+  "reach": 566.3,
+  "bare": 131.1,
+  "bloom": 0.569,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "0.5",
+  "kind": "spray",
+  "rect": [
+   1935,
+   0,
+   410,
+   463
+  ],
+  "base": [
+   373.5,
+   362.9
+  ],
+  "angle": -2.502,
+  "reach": 449.8,
+  "bare": 103.5,
+  "bloom": 0.7,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.1",
+  "kind": "spray",
+  "rect": [
+   1566,
+   555,
+   610,
+   368
+  ],
+  "base": [
+   509.1,
+   339.8
+  ],
+  "angle": -2.426,
+  "reach": 514.7,
+  "bare": 94.2,
+  "bloom": 0.596,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.2",
+  "kind": "spray",
+  "rect": [
+   1011,
+   0,
+   439,
+   642
+  ],
+  "base": [
+   418.4,
+   549.2
+  ],
+  "angle": -2.404,
+  "reach": 604.1,
+  "bare": 102.6,
+  "bloom": 0.555,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.3",
+  "kind": "spray",
+  "rect": [
+   952,
+   1164,
+   410,
+   738
+  ],
+  "base": [
+   356.8,
+   43.4
+  ],
+  "angle": 1.97,
+  "reach": 668.3,
+  "bare": 59.0,
+  "bloom": 0.502,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.4",
+  "kind": "spray",
+  "rect": [
+   0,
+   0,
+   432,
+   963
+  ],
+  "base": [
+   394.5,
+   492.8
+  ],
+  "angle": 3.128,
+  "reach": 475.6,
+  "bare": 115.4,
+  "bloom": 0.545,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.4-m",
+  "kind": "spray",
+  "rect": [
+   0,
+   966,
+   432,
+   963
+  ],
+  "base": [
+   394.5,
+   470.2
+  ],
+  "angle": -3.128,
+  "reach": 475.6,
+  "bare": 115.4,
+  "bloom": 0.545,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.5",
+  "kind": "spray",
+  "rect": [
+   435,
+   0,
+   573,
+   579
+  ],
+  "base": [
+   518.4,
+   180.9
+  ],
+  "angle": 2.698,
+  "reach": 500.3,
+  "bare": 103.0,
+  "bloom": 0.614,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.5-m",
+  "kind": "spray",
+  "rect": [
+   435,
+   582,
+   573,
+   579
+  ],
+  "base": [
+   518.4,
+   398.1
+  ],
+  "angle": -2.698,
+  "reach": 500.3,
+  "bare": 103.0,
+  "bloom": 0.614,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "0.8",
+  "kind": "buds",
+  "rect": [
+   2525,
+   1139,
+   377,
+   359
+  ],
+  "base": [
+   339.0,
+   249.6
+  ],
+  "angle": -2.706,
+  "reach": 359.6,
+  "bare": 77.0,
+  "bloom": 0.19,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "0.20",
+  "kind": "buds",
+  "rect": [
+   2023,
+   1657,
+   199,
+   306
+  ],
+  "base": [
+   64.8,
+   265.2
+  ],
+  "angle": -1.421,
+  "reach": 230.3,
+  "bare": 85.1,
+  "bloom": 0.491,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "0.20-m",
+  "kind": "buds",
+  "rect": [
+   2225,
+   1499,
+   199,
+   306
+  ],
+  "base": [
+   134.2,
+   265.2
+  ],
+  "angle": 4.563,
+  "reach": 230.3,
+  "bare": 85.1,
+  "bloom": 0.491,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "0.21",
+  "kind": "buds",
+  "rect": [
+   2790,
+   0,
+   253,
+   371
+  ],
+  "base": [
+   112.4,
+   325.5
+  ],
+  "angle": -1.503,
+  "reach": 287.4,
+  "bare": 80.7,
+  "bloom": 0.45,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "0.21-m",
+  "kind": "buds",
+  "rect": [
+   2790,
+   374,
+   253,
+   371
+  ],
+  "base": [
+   140.6,
+   325.5
+  ],
+  "angle": 4.645,
+  "reach": 287.4,
+  "bare": 80.7,
+  "bloom": 0.45,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.6",
+  "kind": "buds",
+  "rect": [
+   1365,
+   1691,
+   326,
+   349
+  ],
+  "base": [
+   298.6,
+   328.1
+  ],
+  "angle": -2.352,
+  "reach": 363.9,
+  "bare": 56.2,
+  "bloom": 0.15,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.6-m",
+  "kind": "buds",
+  "rect": [
+   1694,
+   1691,
+   326,
+   349
+  ],
+  "base": [
+   298.6,
+   20.9
+  ],
+  "angle": 2.352,
+  "reach": 363.9,
+  "bare": 56.2,
+  "bloom": 0.15,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.7",
+  "kind": "buds",
+  "rect": [
+   435,
+   1164,
+   514,
+   590
+  ],
+  "base": [
+   80.1,
+   515.1
+  ],
+  "angle": -0.895,
+  "reach": 549.0,
+  "bare": 135.8,
+  "bloom": 0.118,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.20",
+  "kind": "buds",
+  "rect": [
+   435,
+   1757,
+   318,
+   282
+  ],
+  "base": [
+   285.6,
+   251.9
+  ],
+  "angle": -2.482,
+  "reach": 296.9,
+  "bare": 69.1,
+  "bloom": 0.218,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.20-m",
+  "kind": "buds",
+  "rect": [
+   1783,
+   1336,
+   282,
+   318
+  ],
+  "base": [
+   251.9,
+   285.6
+  ],
+  "angle": 4.053,
+  "reach": 296.9,
+  "bare": 69.1,
+  "bloom": 0.218,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.21",
+  "kind": "buds",
+  "rect": [
+   2589,
+   772,
+   379,
+   364
+  ],
+  "base": [
+   163.5,
+   327.6
+  ],
+  "angle": -1.404,
+  "reach": 319.1,
+  "bare": 53.0,
+  "bloom": 0.246,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.21-m",
+  "kind": "buds",
+  "rect": [
+   2143,
+   1132,
+   379,
+   364
+  ],
+  "base": [
+   215.5,
+   327.6
+  ],
+  "angle": 4.546,
+  "reach": 319.1,
+  "bare": 53.0,
+  "bloom": 0.246,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.22",
+  "kind": "buds",
+  "rect": [
+   2179,
+   772,
+   407,
+   357
+  ],
+  "base": [
+   131.6,
+   315.3
+  ],
+  "angle": -1.18,
+  "reach": 299.0,
+  "bare": 88.9,
+  "bloom": 0.239,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.22-m",
+  "kind": "buds",
+  "rect": [
+   1783,
+   926,
+   357,
+   407
+  ],
+  "base": [
+   315.3,
+   131.6
+  ],
+  "angle": 2.751,
+  "reach": 299.0,
+  "bare": 88.9,
+  "bloom": 0.239,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.23",
+  "kind": "buds",
+  "rect": [
+   2348,
+   0,
+   439,
+   383
+  ],
+  "base": [
+   285.8,
+   343.2
+  ],
+  "angle": -2.157,
+  "reach": 367.6,
+  "bare": 53.6,
+  "bloom": 0.24,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ },
+ {
+  "id": "1.23-m",
+  "kind": "buds",
+  "rect": [
+   2348,
+   386,
+   439,
+   383
+  ],
+  "base": [
+   153.2,
+   343.2
+  ],
+  "angle": 5.299,
+  "reach": 367.6,
+  "bare": 53.6,
+  "bloom": 0.24,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "jasmine"
+ }
+]

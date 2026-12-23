@@ -1,0 +1,372 @@
+{
+ "atlas": "bougainvillea",
+ "designed": true,
+ "viewBox": {
+  "x": 15,
+  "y": 189,
+  "width": 1045,
+  "height": 1348
+ },
+ "placements": [
+  {
+   "order": 19,
+   "kind": "spray",
+   "piece": "0.4-m",
+   "x": 796.5,
+   "y": 688.9,
+   "toward": -0.6031,
+   "reach": 294.9,
+   "tint": [
+    0.93,
+    0.828,
+    0.874
+   ],
+   "from": 4,
+   "until": null,
+   "seq": 21,
+   "z": 1
+  },
+  {
+   "order": 18,
+   "kind": "spray",
+   "piece": "0.2",
+   "x": 735.1,
+   "y": 660.0,
+   "toward": -1.1418,
+   "reach": 315.1,
+   "tint": [
+    0.87,
+    0.87,
+    0.87
+   ],
+   "from": 4,
+   "until": null,
+   "seq": 20,
+   "z": 2
+  },
+  {
+   "order": 0,
+   "kind": "buds",
+   "piece": "1.0",
+   "x": 229.3,
+   "y": 742.6,
+   "toward": -1.9851,
+   "reach": 130.9,
+   "tint": [
+    0.98,
+    0.98,
+    0.98
+   ],
+   "from": 0,
+   "until": 2,
+   "seq": 1,
+   "z": 3
+  },
+  {
+   "order": 1,
+   "kind": "buds",
+   "piece": "2.1",
+   "x": 458.5,
+   "y": 628.8,
+   "toward": -1.6197,
+   "reach": 245.7,
+   "tint": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "from": 0,
+   "until": 3,
+   "seq": 2,
+   "z": 4
+  },
+  {
+   "order": 2,
+   "kind": "buds",
+   "piece": "2.2",
+   "x": 521.0,
+   "y": 574.5,
+   "toward": -0.9734,
+   "reach": 253.7,
+   "tint": [
+    0.96,
+    0.96,
+    0.96
+   ],
+   "from": 0,
+   "until": 1,
+   "seq": 3,
+   "z": 5
+  },
+  {
+   "order": 3,
+   "kind": "buds",
+   "piece": "2.0",
+   "x": 322.9,
+   "y": 701.8,
+   "toward": -1.9277,
+   "reach": 307.2,
+   "tint": [
+    0.96,
+    0.96,
+    0.96
+   ],
+   "from": 0,
+   "until": 4,
+   "seq": 4,
+   "z": 6
+  },
+  {
+   "order": 4,
+   "kind": "buds",
+   "piece": "1.2",
+   "x": 770.6,
+   "y": 706.9,
+   "toward": -1.8004,
+   "reach": 126.5,
+   "tint": [
+    0.96,
+    0.96,
+    0.96
+   ],
+   "from": 0,
+   "until": 1,
+   "seq": 5,
+   "z": 7
+  },
+  {
+   "order": 5,
+   "kind": "buds",
+   "piece": "1.0",
+   "x": 626.9,
+   "y": 676.4,
+   "toward": -1.2656,
+   "reach": 179.0,
+   "tint": [
+    0.97,
+    0.97,
+    0.97
+   ],
+   "from": 0,
+   "until": 3,
+   "seq": 6,
+   "z": 8
+  },
+  {
+   "order": 6,
+   "kind": "buds",
+   "piece": "1.2",
+   "x": 217.4,
+   "y": 788.4,
+   "toward": -3.1335,
+   "reach": 125.7,
+   "tint": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "from": 0,
+   "until": 4,
+   "seq": 8,
+   "z": 9
+  },
+  {
+   "order": 13,
+   "kind": "spray",
+   "piece": "0.4",
+   "x": 490.7,
+   "y": 564.0,
+   "toward": -1.4995,
+   "reach": 363.1,
+   "tint": [
+    0.91,
+    0.91,
+    0.91
+   ],
+   "from": 3,
+   "until": null,
+   "seq": 15,
+   "z": 10
+  },
+  {
+   "order": 7,
+   "kind": "spray",
+   "piece": "0.4",
+   "x": 730.4,
+   "y": 743.8,
+   "toward": -0.9701,
+   "reach": 263.0,
+   "tint": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "from": 1,
+   "until": null,
+   "seq": 9,
+   "z": 11
+  },
+  {
+   "order": 14,
+   "kind": "spray",
+   "piece": "0.5",
+   "x": 630.5,
+   "y": 683.4,
+   "toward": -1.2084,
+   "reach": 238.2,
+   "tint": [
+    0.94,
+    0.94,
+    0.94
+   ],
+   "from": 3,
+   "until": null,
+   "seq": 16,
+   "z": 12
+  },
+  {
+   "order": 8,
+   "kind": "spray",
+   "piece": "0.1",
+   "x": 534.2,
+   "y": 613.6,
+   "toward": -1.0354,
+   "reach": 347.8,
+   "tint": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "from": 1,
+   "until": null,
+   "seq": 10,
+   "z": 13
+  },
+  {
+   "order": 9,
+   "kind": "spray",
+   "piece": "0.3",
+   "x": 306.8,
+   "y": 723.7,
+   "toward": -1.9436,
+   "reach": 339.5,
+   "tint": [
+    0.97,
+    0.97,
+    0.97
+   ],
+   "from": 1,
+   "until": null,
+   "seq": 11,
+   "z": 14
+  },
+  {
+   "order": 17,
+   "kind": "spray",
+   "piece": "0.3",
+   "x": 300.9,
+   "y": 755.3,
+   "toward": -2.3804,
+   "reach": 356.4,
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "from": 4,
+   "until": null,
+   "seq": 19,
+   "z": 15
+  },
+  {
+   "order": 10,
+   "kind": "spray",
+   "piece": "0.5",
+   "x": 468.5,
+   "y": 625.2,
+   "toward": -1.6701,
+   "reach": 189.3,
+   "tint": [
+    0.92,
+    0.92,
+    0.92
+   ],
+   "from": 1,
+   "until": null,
+   "seq": 12,
+   "z": 16
+  },
+  {
+   "order": 16,
+   "kind": "spray",
+   "piece": "0.4-m",
+   "x": 291.1,
+   "y": 804.2,
+   "toward": -2.8757,
+   "reach": 308.0,
+   "tint": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "from": 4,
+   "until": null,
+   "seq": 18,
+   "z": 17
+  },
+  {
+   "order": 11,
+   "kind": "spray",
+   "piece": "0.4",
+   "x": 270.7,
+   "y": 803.3,
+   "toward": -2.1861,
+   "reach": 307.3,
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "from": 2,
+   "until": null,
+   "seq": 13,
+   "z": 18
+  },
+  {
+   "order": 12,
+   "kind": "spray",
+   "piece": "0.2-m",
+   "x": 447.9,
+   "y": 621.5,
+   "toward": -1.9157,
+   "reach": 336.9,
+   "tint": [
+    0.94,
+    0.94,
+    0.94
+   ],
+   "from": 2,
+   "until": null,
+   "seq": 14,
+   "z": 19
+  },
+  {
+   "order": 15,
+   "kind": "spray",
+   "piece": "0.1-m",
+   "x": 391.9,
+   "y": 545.6,
+   "toward": -2.6405,
+   "reach": 316.8,
+   "tint": [
+    0.92,
+    0.92,
+    0.92
+   ],
+   "from": 4,
+   "until": null,
+   "seq": 17,
+   "z": 20
+  }
+ ]
+}

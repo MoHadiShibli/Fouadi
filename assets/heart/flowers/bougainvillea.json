@@ -1,0 +1,275 @@
+[
+ {
+  "id": "0.1",
+  "kind": "spray",
+  "rect": [
+   854,
+   0,
+   593,
+   929
+  ],
+  "base": [
+   564.8,
+   854.7
+  ],
+  "angle": -2.262,
+  "reach": 891.1,
+  "bare": 157.4,
+  "bloom": 0.733,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "0.1-m",
+  "kind": "spray",
+  "rect": [
+   854,
+   932,
+   593,
+   929
+  ],
+  "base": [
+   564.8,
+   74.3
+  ],
+  "angle": 2.262,
+  "reach": 891.1,
+  "bare": 157.4,
+  "bloom": 0.733,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "0.2",
+  "kind": "spray",
+  "rect": [
+   1450,
+   0,
+   771,
+   667
+  ],
+  "base": [
+   82.2,
+   642.4
+  ],
+  "angle": -0.794,
+  "reach": 863.1,
+  "bare": 121.1,
+  "bloom": 0.745,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "0.2-m",
+  "kind": "spray",
+  "rect": [
+   2224,
+   0,
+   771,
+   667
+  ],
+  "base": [
+   688.8,
+   642.4
+  ],
+  "angle": 3.935,
+  "reach": 863.1,
+  "bare": 121.1,
+  "bloom": 0.745,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "0.3",
+  "kind": "spray",
+  "rect": [
+   1450,
+   670,
+   534,
+   958
+  ],
+  "base": [
+   176.8,
+   929.8
+  ],
+  "angle": -1.417,
+  "reach": 913.1,
+  "bare": 190.6,
+  "bloom": 0.774,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "0.4",
+  "kind": "spray",
+  "rect": [
+   0,
+   0,
+   851,
+   1009
+  ],
+  "base": [
+   821.5,
+   613.2
+  ],
+  "angle": -2.872,
+  "reach": 930.3,
+  "bare": 236.2,
+  "bloom": 0.776,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "0.4-m",
+  "kind": "spray",
+  "rect": [
+   0,
+   1012,
+   851,
+   1009
+  ],
+  "base": [
+   821.5,
+   395.8
+  ],
+  "angle": 2.872,
+  "reach": 930.3,
+  "bare": 236.2,
+  "bloom": 0.776,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "0.5",
+  "kind": "spray",
+  "rect": [
+   1987,
+   670,
+   607,
+   550
+  ],
+  "base": [
+   585.7,
+   352.9
+  ],
+  "angle": -2.9,
+  "reach": 610.3,
+  "bare": 108.4,
+  "bloom": 0.772,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "1.0",
+  "kind": "buds",
+  "rect": [
+   2310,
+   1343,
+   441,
+   485
+  ],
+  "base": [
+   208.6,
+   467.7
+  ],
+  "angle": -1.52,
+  "reach": 458.6,
+  "bare": 42.2,
+  "bloom": 0.323,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "1.2",
+  "kind": "buds",
+  "rect": [
+   1450,
+   1631,
+   318,
+   320
+  ],
+  "base": [
+   264.3,
+   306.2
+  ],
+  "angle": -2.104,
+  "reach": 324.1,
+  "bare": 20.8,
+  "bloom": 0.329,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "2.0",
+  "kind": "buds",
+  "rect": [
+   1987,
+   1223,
+   320,
+   813
+  ],
+  "base": [
+   165.9,
+   795.2
+  ],
+  "angle": -1.584,
+  "reach": 787.0,
+  "bare": 194.1,
+  "bloom": 0.302,
+  "size": 1.0,
+  "own_sheet": 2,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "2.1",
+  "kind": "buds",
+  "rect": [
+   2754,
+   1343,
+   290,
+   644
+  ],
+  "base": [
+   108.2,
+   629.2
+  ],
+  "angle": -1.464,
+  "reach": 629.5,
+  "bare": 147.3,
+  "bloom": 0.283,
+  "size": 1.0,
+  "own_sheet": 2,
+  "flower": "bougainvillea"
+ },
+ {
+  "id": "2.2",
+  "kind": "buds",
+  "rect": [
+   2597,
+   670,
+   387,
+   670
+  ],
+  "base": [
+   162.2,
+   653.5
+  ],
+  "angle": -1.59,
+  "reach": 650.0,
+  "bare": 227.2,
+  "bloom": 0.337,
+  "size": 1.0,
+  "own_sheet": 2,
+  "flower": "bougainvillea"
+ }
+]

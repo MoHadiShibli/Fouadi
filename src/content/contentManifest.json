@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 6,
+  "contentVersion": "bad24324262c1fc0",
+  "sha256": "ceea2efc53e45f3aea315c392997ea577a48ccb8d6e2c91376722a3b1ea05ffe",
+  "bytes": 46891008,
+  "sourcesFetched": "2026-11-14",
+  "counts": {
+    "ayat": 6236,
+    "words": 77429,
+    "wordsWithMeaning": 77429,
+    "asbab": 201,
+    "fawaid": 2212,
+    "similar": 4486,
+    "similarItems": 18619
+  },
+  "mushafs": [
+    {
+      "id": 1,
+      "slug": "madinah-1421",
+      "pages": 604
+    },
+    {
+      "id": 2,
+      "slug": "madinah-1405",
+      "pages": 604
+    },
+    {
+      "id": 19,
+      "slug": "madinah-1441",
+      "pages": 604
+    },
+    {
+      "id": 5,
+      "slug": "madinah-hafs",
+      "pages": 604
+    },
+    {
+      "id": 6,
+      "slug": "indopak-15",
+      "pages": 610
+    },
+    {
+      "id": 7,
+      "slug": "indopak-16",
+      "pages": 548
+    }
+  ]
+}

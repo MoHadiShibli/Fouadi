@@ -1,0 +1,1820 @@
+{
+  "sourceSha256": "4c8f002e7538ef6351ac676eb0f2c1708ecd17f6f8a5fc4a19dbc8eaf4dddff5",
+  "unitsPerEm": 2048,
+  "glyphs": {
+    "0": { "text": "", "mark": false },
+    "1": { "text": "", "mark": false },
+    "2": { "text": "", "mark": false },
+    "3": { "text": " ", "mark": false },
+    "4": { "text": "(", "mark": false },
+    "5": { "text": ")", "mark": false },
+    "6": { "text": "-", "mark": true },
+    "7": { "text": "ˆ", "mark": false },
+    "8": { "text": "ˇ", "mark": false },
+    "9": { "text": "،", "mark": false },
+    "10": { "text": "ؐ", "mark": true },
+    "11": { "text": "ؑ", "mark": false },
+    "12": { "text": "ؓ", "mark": false },
+    "13": { "text": "ؔ", "mark": true },
+    "14": { "text": "ؕ", "mark": true },
+    "15": { "text": "ؗ", "mark": true },
+    "16": { "text": "؛", "mark": false },
+    "17": { "text": "؟", "mark": false },
+    "18": { "text": "ء", "mark": false },
+    "19": {
+      "text": "آ",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M253 1344Q277 1344 301 1184L373 1024L341 840L365 392V320Q349 46 285 0L277 8L285 128Q285 290 181 1160Q231 1344 253 1344Z"
+        },
+        {
+          "source": [1],
+          "path": "M533 1792 537 1786Q537 1683 373 1572Q277 1530 179 1530L133 1536Q107 1438 97 1438Q85 1438 66 1521Q30 1569 -51 1643V1653Q-34 1756 -11 1756Q89 1649 235 1649Q405 1649 533 1792Z"
+        }
+      ]
+    },
+    "20": { "text": "أ", "mark": false },
+    "21": { "text": "ؤ", "mark": false },
+    "22": { "text": "إ", "mark": false },
+    "23": { "text": "ئ", "mark": false },
+    "24": { "text": "ا", "mark": false },
+    "25": { "text": "ب", "mark": false },
+    "26": { "text": "ة", "mark": false },
+    "27": { "text": "ت", "mark": false },
+    "28": { "text": "ث", "mark": false },
+    "29": { "text": "ج", "mark": false },
+    "30": { "text": "ح", "mark": false },
+    "31": { "text": "خ", "mark": false },
+    "32": { "text": "د", "mark": false },
+    "33": { "text": "ذ", "mark": false },
+    "34": { "text": "ر", "mark": false },
+    "35": { "text": "ز", "mark": false },
+    "36": { "text": "س", "mark": false },
+    "37": { "text": "ش", "mark": false },
+    "38": { "text": "ص", "mark": false },
+    "39": { "text": "ض", "mark": false },
+    "40": { "text": "ط", "mark": false },
+    "41": { "text": "ظ", "mark": false },
+    "42": { "text": "ع", "mark": false },
+    "43": { "text": "غ", "mark": false },
+    "44": { "text": "ـ", "mark": false },
+    "45": { "text": "ف", "mark": false },
+    "46": { "text": "ق", "mark": false },
+    "47": { "text": "ك", "mark": false },
+    "48": { "text": "ل", "mark": false },
+    "49": { "text": "م", "mark": false },
+    "50": { "text": "ن", "mark": false },
+    "51": { "text": "ه", "mark": false },
+    "52": { "text": "و", "mark": false },
+    "53": { "text": "ى", "mark": false },
+    "54": { "text": "ي", "mark": false },
+    "55": { "text": "ً", "mark": true },
+    "56": { "text": "ٌ", "mark": true },
+    "57": { "text": "ٍ", "mark": true },
+    "58": { "text": "َ", "mark": true },
+    "59": { "text": "ُ", "mark": true },
+    "60": { "text": "ِ", "mark": true },
+    "61": { "text": "ّ", "mark": true },
+    "62": { "text": "ْ", "mark": true },
+    "63": { "text": "ٓ", "mark": true },
+    "64": { "text": "ٔ", "mark": true },
+    "65": { "text": "ٕ", "mark": true },
+    "66": { "text": "ٖ", "mark": true },
+    "67": { "text": "ٗ", "mark": true },
+    "68": { "text": "ٚ", "mark": true },
+    "69": { "text": "٠", "mark": false },
+    "70": { "text": "١", "mark": false },
+    "71": { "text": "٢", "mark": false },
+    "72": { "text": "٣", "mark": false },
+    "73": { "text": "٤", "mark": false },
+    "74": { "text": "٥", "mark": false },
+    "75": { "text": "٦", "mark": false },
+    "76": { "text": "٧", "mark": false },
+    "77": { "text": "٨", "mark": false },
+    "78": { "text": "٩", "mark": false },
+    "79": { "text": "٪", "mark": false },
+    "80": { "text": "٭", "mark": false },
+    "81": { "text": "ٮ", "mark": false },
+    "82": { "text": "ٰ", "mark": true },
+    "83": { "text": "ٱ", "mark": false },
+    "84": { "text": "ٲ", "mark": false },
+    "85": { "text": "ٹ", "mark": false },
+    "86": { "text": "ټ", "mark": false },
+    "87": { "text": "پ", "mark": false },
+    "88": { "text": "ځ", "mark": false },
+    "89": { "text": "څ", "mark": false },
+    "90": { "text": "چ", "mark": false },
+    "91": { "text": "ڈ", "mark": false },
+    "92": { "text": "ډ", "mark": false },
+    "93": { "text": "ڑ", "mark": false },
+    "94": { "text": "ړ", "mark": false },
+    "95": { "text": "ږ", "mark": false },
+    "96": { "text": "ژ", "mark": false },
+    "97": { "text": "ښ", "mark": false },
+    "98": { "text": "ڤ", "mark": false },
+    "99": { "text": "ک", "mark": false },
+    "100": { "text": "ڪ", "mark": false },
+    "101": { "text": "ګ", "mark": false },
+    "102": { "text": "ں", "mark": false },
+    "103": { "text": "ڼ", "mark": false },
+    "104": { "text": "ھ", "mark": false },
+    "105": { "text": "ہ", "mark": false },
+    "106": { "text": "ی", "mark": false },
+    "107": { "text": "ۍ", "mark": false },
+    "108": { "text": "ې", "mark": false },
+    "109": { "text": "ے", "mark": false },
+    "110": { "text": "۔", "mark": false },
+    "111": { "text": "ە", "mark": false },
+    "112": { "text": "ۖ", "mark": true },
+    "113": { "text": "ۗ", "mark": true },
+    "114": { "text": "ۘ", "mark": true },
+    "115": { "text": "ۙ", "mark": true },
+    "116": { "text": "ۚ", "mark": true },
+    "117": { "text": "ۛ", "mark": true },
+    "118": { "text": "ۜ", "mark": true },
+    "119": { "text": "۝", "mark": false },
+    "120": { "text": "۞", "mark": false },
+    "121": { "text": "۟", "mark": true },
+    "122": { "text": "۠", "mark": true },
+    "123": { "text": "ۡ", "mark": true },
+    "124": { "text": "ۢ", "mark": true },
+    "125": { "text": "ۣ", "mark": true },
+    "126": { "text": "ۤ", "mark": true },
+    "127": { "text": "ۥ", "mark": true },
+    "128": { "text": "ۦ", "mark": true },
+    "129": { "text": "ۧ", "mark": true },
+    "130": { "text": "ۨ", "mark": true },
+    "131": { "text": "۩", "mark": true },
+    "132": { "text": "۪", "mark": true },
+    "133": { "text": "۫", "mark": true },
+    "134": { "text": "۬", "mark": true },
+    "135": { "text": "ۭ", "mark": true },
+    "136": { "text": "۰", "mark": false },
+    "137": { "text": "۱", "mark": false },
+    "138": { "text": "۲", "mark": false },
+    "139": { "text": "۳", "mark": false },
+    "140": { "text": "۴", "mark": false },
+    "141": { "text": "۵", "mark": false },
+    "142": { "text": "۶", "mark": false },
+    "143": { "text": "۷", "mark": false },
+    "144": { "text": "۸", "mark": false },
+    "145": { "text": "۹", "mark": false },
+    "146": { "text": "‌", "mark": false },
+    "147": { "text": "‍", "mark": false },
+    "148": { "text": "‎", "mark": false },
+    "149": { "text": "‏", "mark": false },
+    "150": { "text": "‐", "mark": true },
+    "151": { "text": "‐", "mark": false },
+    "152": { "text": "–", "mark": false },
+    "153": { "text": "—", "mark": false },
+    "154": { "text": "␡", "mark": false },
+    "155": { "text": "◌", "mark": false },
+    "156": { "text": "", "mark": false },
+    "157": { "text": "", "mark": false },
+    "158": { "text": "", "mark": false },
+    "159": { "text": "", "mark": false },
+    "160": { "text": "", "mark": false },
+    "161": { "text": "", "mark": false },
+    "162": { "text": "", "mark": false },
+    "163": { "text": "", "mark": false },
+    "164": { "text": "", "mark": false },
+    "165": { "text": "", "mark": false },
+    "166": { "text": "", "mark": false },
+    "167": { "text": "", "mark": false },
+    "168": { "text": "", "mark": false },
+    "169": { "text": "", "mark": false },
+    "170": { "text": "", "mark": false },
+    "171": { "text": "", "mark": false },
+    "172": { "text": "", "mark": true },
+    "173": { "text": "", "mark": false },
+    "174": { "text": "", "mark": false },
+    "175": { "text": "", "mark": true },
+    "176": { "text": "", "mark": true },
+    "177": { "text": "", "mark": true },
+    "178": { "text": "", "mark": false },
+    "179": { "text": "", "mark": false },
+    "180": { "text": "", "mark": false },
+    "181": { "text": "", "mark": false },
+    "182": { "text": "", "mark": false },
+    "183": { "text": "", "mark": false },
+    "184": { "text": "", "mark": false },
+    "185": { "text": "", "mark": false },
+    "186": { "text": "", "mark": false },
+    "187": { "text": "", "mark": false },
+    "188": { "text": "", "mark": false },
+    "189": { "text": "", "mark": false },
+    "190": { "text": "", "mark": false },
+    "191": { "text": "", "mark": false },
+    "192": { "text": "", "mark": false },
+    "193": { "text": "", "mark": false },
+    "194": { "text": "", "mark": false },
+    "195": { "text": "", "mark": false },
+    "196": { "text": "", "mark": false },
+    "197": { "text": "", "mark": false },
+    "198": { "text": "", "mark": false },
+    "199": { "text": "", "mark": false },
+    "200": { "text": "", "mark": false },
+    "201": { "text": "", "mark": false },
+    "202": { "text": "", "mark": false },
+    "203": { "text": "", "mark": false },
+    "204": { "text": "", "mark": false },
+    "205": { "text": "", "mark": false },
+    "206": { "text": "", "mark": false },
+    "207": { "text": "", "mark": false },
+    "208": { "text": "", "mark": false },
+    "209": { "text": "", "mark": false },
+    "210": { "text": "", "mark": false },
+    "211": { "text": "", "mark": false },
+    "212": { "text": "", "mark": false },
+    "213": { "text": "", "mark": false },
+    "214": { "text": "", "mark": false },
+    "215": { "text": "", "mark": false },
+    "216": { "text": "", "mark": false },
+    "217": { "text": "", "mark": false },
+    "218": { "text": "", "mark": false },
+    "219": { "text": "", "mark": false },
+    "220": { "text": "", "mark": false },
+    "221": { "text": "", "mark": false },
+    "222": { "text": "", "mark": false },
+    "223": { "text": "", "mark": false },
+    "224": { "text": "", "mark": false },
+    "225": { "text": "", "mark": false },
+    "226": { "text": "", "mark": false },
+    "227": { "text": "", "mark": false },
+    "228": { "text": "", "mark": false },
+    "229": { "text": "", "mark": false },
+    "230": { "text": "", "mark": false },
+    "231": { "text": "", "mark": false },
+    "232": { "text": "", "mark": false },
+    "233": { "text": "", "mark": false },
+    "234": { "text": "", "mark": false },
+    "235": { "text": "", "mark": false },
+    "236": { "text": "", "mark": false },
+    "237": { "text": "", "mark": false },
+    "238": { "text": "", "mark": false },
+    "239": { "text": "", "mark": false },
+    "240": { "text": "", "mark": false },
+    "241": { "text": "", "mark": false },
+    "242": { "text": "", "mark": false },
+    "243": { "text": "", "mark": false },
+    "244": { "text": "", "mark": false },
+    "245": { "text": "", "mark": false },
+    "246": { "text": "", "mark": false },
+    "247": { "text": "", "mark": false },
+    "248": { "text": "", "mark": false },
+    "249": { "text": "", "mark": false },
+    "250": { "text": "", "mark": false },
+    "251": { "text": "", "mark": false },
+    "252": { "text": "", "mark": false },
+    "253": { "text": "", "mark": false },
+    "254": { "text": "", "mark": false },
+    "255": { "text": "", "mark": false },
+    "256": { "text": "", "mark": false },
+    "257": { "text": "", "mark": false },
+    "258": { "text": "", "mark": false },
+    "259": { "text": "", "mark": false },
+    "260": { "text": "", "mark": false },
+    "261": { "text": "", "mark": false },
+    "262": { "text": "", "mark": false },
+    "263": { "text": "", "mark": false },
+    "264": { "text": "", "mark": false },
+    "265": { "text": "", "mark": false },
+    "266": { "text": "", "mark": false },
+    "267": { "text": "", "mark": false },
+    "268": { "text": "", "mark": false },
+    "269": { "text": "", "mark": false },
+    "270": { "text": "", "mark": false },
+    "271": { "text": "", "mark": false },
+    "272": { "text": "", "mark": false },
+    "273": { "text": "", "mark": false },
+    "274": { "text": "", "mark": false },
+    "275": { "text": "", "mark": false },
+    "276": { "text": "", "mark": false },
+    "277": { "text": "", "mark": false },
+    "278": { "text": "", "mark": false },
+    "279": { "text": "", "mark": false },
+    "280": { "text": "", "mark": false },
+    "281": { "text": "", "mark": false },
+    "282": { "text": "", "mark": false },
+    "283": { "text": "", "mark": false },
+    "284": { "text": "", "mark": false },
+    "285": { "text": "", "mark": false },
+    "286": { "text": "", "mark": false },
+    "287": { "text": "", "mark": false },
+    "288": { "text": "", "mark": false },
+    "289": { "text": "", "mark": false },
+    "290": { "text": "", "mark": false },
+    "291": { "text": "", "mark": false },
+    "292": { "text": "", "mark": false },
+    "293": { "text": "", "mark": false },
+    "294": { "text": "", "mark": false },
+    "295": { "text": "", "mark": false },
+    "296": { "text": "", "mark": false },
+    "297": { "text": "", "mark": false },
+    "298": { "text": "", "mark": false },
+    "299": { "text": "", "mark": false },
+    "300": { "text": "", "mark": false },
+    "301": { "text": "", "mark": false },
+    "302": { "text": "", "mark": false },
+    "303": { "text": "", "mark": false },
+    "304": { "text": "", "mark": false },
+    "305": { "text": "", "mark": false },
+    "306": { "text": "", "mark": false },
+    "307": { "text": "", "mark": false },
+    "308": { "text": "", "mark": false },
+    "309": { "text": "", "mark": false },
+    "310": { "text": "", "mark": false },
+    "311": { "text": "", "mark": false },
+    "312": { "text": "", "mark": false },
+    "313": { "text": "", "mark": false },
+    "314": { "text": "", "mark": false },
+    "315": { "text": "", "mark": false },
+    "316": { "text": "", "mark": false },
+    "317": { "text": "", "mark": false },
+    "318": { "text": "", "mark": false },
+    "319": { "text": "", "mark": false },
+    "320": { "text": "", "mark": false },
+    "321": { "text": "", "mark": false },
+    "322": { "text": "", "mark": false },
+    "323": { "text": "", "mark": false },
+    "324": { "text": "", "mark": false },
+    "325": { "text": "", "mark": false },
+    "326": { "text": "", "mark": false },
+    "327": { "text": "", "mark": false },
+    "328": { "text": "", "mark": false },
+    "329": { "text": "", "mark": false },
+    "330": { "text": "", "mark": false },
+    "331": { "text": "", "mark": false },
+    "332": { "text": "", "mark": false },
+    "333": { "text": "", "mark": false },
+    "334": { "text": "", "mark": false },
+    "335": { "text": "", "mark": false },
+    "336": { "text": "", "mark": false },
+    "337": { "text": "", "mark": false },
+    "338": { "text": "", "mark": false },
+    "339": { "text": "", "mark": false },
+    "340": { "text": "", "mark": false },
+    "341": { "text": "", "mark": false },
+    "342": { "text": "", "mark": false },
+    "343": { "text": "", "mark": false },
+    "344": { "text": "", "mark": false },
+    "345": { "text": "", "mark": false },
+    "346": { "text": "", "mark": false },
+    "347": { "text": "", "mark": false },
+    "348": { "text": "", "mark": false },
+    "349": { "text": "", "mark": false },
+    "350": { "text": "", "mark": false },
+    "351": { "text": "", "mark": false },
+    "352": { "text": "", "mark": false },
+    "353": { "text": "", "mark": false },
+    "354": { "text": "", "mark": false },
+    "355": { "text": "", "mark": false },
+    "356": { "text": "", "mark": false },
+    "357": { "text": "", "mark": false },
+    "358": { "text": "", "mark": false },
+    "359": { "text": "", "mark": false },
+    "360": { "text": "", "mark": false },
+    "361": { "text": "", "mark": false },
+    "362": { "text": "", "mark": false },
+    "363": { "text": "", "mark": false },
+    "364": { "text": "", "mark": false },
+    "365": { "text": "", "mark": false },
+    "366": { "text": "", "mark": false },
+    "367": { "text": "", "mark": false },
+    "368": { "text": "", "mark": false },
+    "369": { "text": "", "mark": false },
+    "370": { "text": "", "mark": false },
+    "371": { "text": "", "mark": false },
+    "372": { "text": "", "mark": false },
+    "373": { "text": "", "mark": false },
+    "374": { "text": "", "mark": false },
+    "375": { "text": "", "mark": false },
+    "376": { "text": "", "mark": false },
+    "377": { "text": "", "mark": false },
+    "378": { "text": "", "mark": false },
+    "379": { "text": "", "mark": false },
+    "380": { "text": "", "mark": false },
+    "381": { "text": "", "mark": false },
+    "382": { "text": "", "mark": false },
+    "383": { "text": "", "mark": false },
+    "384": { "text": "", "mark": false },
+    "385": { "text": "", "mark": false },
+    "386": { "text": "", "mark": false },
+    "387": { "text": "", "mark": false },
+    "388": { "text": "", "mark": false },
+    "389": { "text": "", "mark": false },
+    "390": { "text": "", "mark": false },
+    "391": { "text": "", "mark": false },
+    "392": { "text": "", "mark": false },
+    "393": { "text": "", "mark": false },
+    "394": { "text": "", "mark": false },
+    "395": { "text": "", "mark": false },
+    "396": { "text": "", "mark": false },
+    "397": { "text": "", "mark": false },
+    "398": { "text": "", "mark": false },
+    "399": { "text": "", "mark": false },
+    "400": { "text": "", "mark": false },
+    "401": { "text": "", "mark": false },
+    "402": { "text": "", "mark": false },
+    "403": { "text": "", "mark": false },
+    "404": { "text": "", "mark": false },
+    "405": { "text": "", "mark": false },
+    "406": { "text": "", "mark": false },
+    "407": { "text": "", "mark": false },
+    "408": { "text": "", "mark": false },
+    "409": { "text": "", "mark": false },
+    "410": { "text": "", "mark": false },
+    "411": { "text": "", "mark": false },
+    "412": { "text": "", "mark": false },
+    "413": { "text": "", "mark": false },
+    "414": { "text": "", "mark": false },
+    "415": { "text": "", "mark": false },
+    "416": { "text": "", "mark": false },
+    "417": { "text": "", "mark": false },
+    "418": { "text": "", "mark": false },
+    "419": { "text": "", "mark": false },
+    "420": { "text": "", "mark": false },
+    "421": { "text": "", "mark": false },
+    "422": { "text": "", "mark": false },
+    "423": { "text": "", "mark": false },
+    "424": { "text": "", "mark": false },
+    "425": { "text": "", "mark": false },
+    "426": { "text": "", "mark": false },
+    "427": { "text": "", "mark": false },
+    "428": { "text": "", "mark": false },
+    "429": { "text": "", "mark": false },
+    "430": { "text": "", "mark": false },
+    "431": { "text": "", "mark": false },
+    "432": { "text": "", "mark": false },
+    "433": { "text": "", "mark": false },
+    "434": { "text": "", "mark": false },
+    "435": { "text": "", "mark": false },
+    "436": { "text": "", "mark": false },
+    "437": { "text": "", "mark": false },
+    "438": { "text": "", "mark": false },
+    "439": { "text": "", "mark": false },
+    "440": { "text": "", "mark": false },
+    "441": { "text": "", "mark": false },
+    "442": { "text": "", "mark": false },
+    "443": { "text": "", "mark": false },
+    "444": { "text": "", "mark": false },
+    "445": { "text": "", "mark": false },
+    "446": { "text": "", "mark": false },
+    "447": { "text": "", "mark": false },
+    "448": { "text": "", "mark": false },
+    "449": { "text": "", "mark": false },
+    "450": { "text": "", "mark": false },
+    "451": { "text": "", "mark": false },
+    "452": { "text": "", "mark": false },
+    "453": { "text": "", "mark": false },
+    "454": { "text": "", "mark": false },
+    "455": { "text": "", "mark": false },
+    "456": { "text": "", "mark": false },
+    "457": { "text": "", "mark": false },
+    "458": { "text": "", "mark": false },
+    "459": { "text": "", "mark": false },
+    "460": { "text": "", "mark": false },
+    "461": { "text": "", "mark": false },
+    "462": { "text": "", "mark": false },
+    "463": { "text": "", "mark": false },
+    "464": { "text": "", "mark": false },
+    "465": { "text": "", "mark": false },
+    "466": { "text": "", "mark": false },
+    "467": { "text": "", "mark": false },
+    "468": { "text": "", "mark": false },
+    "469": { "text": "", "mark": false },
+    "470": { "text": "", "mark": false },
+    "471": { "text": "", "mark": false },
+    "472": { "text": "", "mark": false },
+    "473": { "text": "", "mark": false },
+    "474": { "text": "", "mark": false },
+    "475": { "text": "", "mark": false },
+    "476": { "text": "", "mark": false },
+    "477": { "text": "", "mark": false },
+    "478": { "text": "", "mark": false },
+    "479": { "text": "", "mark": false },
+    "480": { "text": "", "mark": false },
+    "481": { "text": "", "mark": false },
+    "482": { "text": "", "mark": false },
+    "483": { "text": "", "mark": false },
+    "484": { "text": "", "mark": false },
+    "485": { "text": "", "mark": false },
+    "486": { "text": "", "mark": false },
+    "487": { "text": "", "mark": false },
+    "488": { "text": "", "mark": false },
+    "489": { "text": "", "mark": false },
+    "490": { "text": "", "mark": false },
+    "491": { "text": "", "mark": false },
+    "492": { "text": "", "mark": false },
+    "493": { "text": "", "mark": false },
+    "494": { "text": "", "mark": false },
+    "495": { "text": "", "mark": false },
+    "496": { "text": "", "mark": false },
+    "497": { "text": "", "mark": false },
+    "498": { "text": "", "mark": false },
+    "499": { "text": "", "mark": false },
+    "500": { "text": "", "mark": false },
+    "501": { "text": "", "mark": false },
+    "502": { "text": "", "mark": false },
+    "503": { "text": "", "mark": false },
+    "504": { "text": "", "mark": false },
+    "505": { "text": "", "mark": false },
+    "506": { "text": "", "mark": false },
+    "507": { "text": "", "mark": false },
+    "508": { "text": "", "mark": false },
+    "509": { "text": "", "mark": false },
+    "510": { "text": "", "mark": false },
+    "511": { "text": "", "mark": false },
+    "512": { "text": "", "mark": false },
+    "513": { "text": "", "mark": false },
+    "514": { "text": "", "mark": false },
+    "515": { "text": "", "mark": false },
+    "516": { "text": "", "mark": false },
+    "517": { "text": "", "mark": false },
+    "518": { "text": "", "mark": false },
+    "519": { "text": "", "mark": false },
+    "520": { "text": "", "mark": false },
+    "521": { "text": "", "mark": false },
+    "522": { "text": "", "mark": false },
+    "523": { "text": "", "mark": false },
+    "524": { "text": "", "mark": false },
+    "525": { "text": "", "mark": false },
+    "526": { "text": "", "mark": false },
+    "527": { "text": "", "mark": false },
+    "528": { "text": "", "mark": false },
+    "529": { "text": "", "mark": false },
+    "530": { "text": "", "mark": false },
+    "531": { "text": "", "mark": false },
+    "532": { "text": "", "mark": false },
+    "533": { "text": "", "mark": false },
+    "534": { "text": "", "mark": false },
+    "535": { "text": "", "mark": false },
+    "536": { "text": "", "mark": false },
+    "537": { "text": "", "mark": false },
+    "538": { "text": "", "mark": false },
+    "539": { "text": "", "mark": false },
+    "540": { "text": "", "mark": false },
+    "541": { "text": "", "mark": false },
+    "542": { "text": "", "mark": false },
+    "543": { "text": "", "mark": false },
+    "544": { "text": "", "mark": false },
+    "545": { "text": "", "mark": false },
+    "546": { "text": "", "mark": false },
+    "547": { "text": "", "mark": false },
+    "548": { "text": "", "mark": false },
+    "549": { "text": "", "mark": false },
+    "550": { "text": "", "mark": false },
+    "551": { "text": "", "mark": false },
+    "552": { "text": "", "mark": false },
+    "553": { "text": "", "mark": false },
+    "554": { "text": "", "mark": false },
+    "555": { "text": "", "mark": false },
+    "556": { "text": "", "mark": false },
+    "557": { "text": "", "mark": false },
+    "558": { "text": "", "mark": false },
+    "559": { "text": "", "mark": false },
+    "560": { "text": "", "mark": false },
+    "561": { "text": "", "mark": false },
+    "562": { "text": "", "mark": false },
+    "563": { "text": "", "mark": false },
+    "564": { "text": "", "mark": false },
+    "565": { "text": "", "mark": false },
+    "566": { "text": "", "mark": false },
+    "567": { "text": "", "mark": false },
+    "568": { "text": "", "mark": false },
+    "569": { "text": "", "mark": false },
+    "570": { "text": "", "mark": false },
+    "571": { "text": "", "mark": false },
+    "572": { "text": "", "mark": false },
+    "573": { "text": "", "mark": false },
+    "574": { "text": "", "mark": false },
+    "575": { "text": "", "mark": false },
+    "576": { "text": "", "mark": false },
+    "577": { "text": "", "mark": false },
+    "578": { "text": "", "mark": false },
+    "579": { "text": "", "mark": false },
+    "580": { "text": "", "mark": false },
+    "581": { "text": "", "mark": false },
+    "582": { "text": "", "mark": false },
+    "583": { "text": "", "mark": false },
+    "584": { "text": "", "mark": false },
+    "585": { "text": "", "mark": false },
+    "586": { "text": "", "mark": false },
+    "587": { "text": "ٱ", "mark": false },
+    "588": { "text": "ٱ", "mark": false },
+    "589": { "text": "پ", "mark": false },
+    "590": { "text": "پ", "mark": false },
+    "591": { "text": "پ", "mark": false },
+    "592": { "text": "پ", "mark": false },
+    "593": { "text": "ڤ", "mark": false },
+    "594": { "text": "ڤ", "mark": false },
+    "595": { "text": "ڤ", "mark": false },
+    "596": { "text": "ڤ", "mark": false },
+    "597": { "text": "چ", "mark": false },
+    "598": { "text": "چ", "mark": false },
+    "599": { "text": "چ", "mark": false },
+    "600": { "text": "چ", "mark": false },
+    "601": { "text": "ژ", "mark": false },
+    "602": { "text": "ژ", "mark": false },
+    "603": { "text": "ک", "mark": false },
+    "604": { "text": "ک", "mark": false },
+    "605": { "text": "ک", "mark": false },
+    "606": { "text": "ک", "mark": false },
+    "607": { "text": "گ", "mark": false },
+    "608": { "text": "گ", "mark": false },
+    "609": { "text": "گ", "mark": false },
+    "610": { "text": "گ", "mark": false },
+    "611": { "text": "ی", "mark": false },
+    "612": { "text": "ی", "mark": false },
+    "613": { "text": "بم", "mark": false },
+    "614": {
+      "text": "بى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M927 504Q919 556 703 776Q692 964 705.5 978.5Q719 993 735 984Q991 761 991 592Q985 481 943 400L925 376ZM897 -293Q929 -293 1050 -370Q1050 -418 973 -523Q820 -474 820 -434Q824 -398 897 -293Z"
+        },
+        {
+          "source": [1],
+          "path": "M925 376Q1095 335 1095 264V184Q1095 -14 791 -264Q644 -368 447 -368Q337 -343 289.5 -318.0Q242 -293 175 -208Q55 -48 55 88Q55 412 263 608Q300 634 295 600Q295 571 175 376Q127 279 127 192Q127 68 303 -80Q428 -149 575 -136Q749 -136 1007 104L855 152Q811 163 719 176V184Q713 385 823 408Q903 451 927 504Z"
+        }
+      ]
+    },
+    "615": { "text": "بي", "mark": false },
+    "616": { "text": "تم", "mark": false },
+    "617": { "text": "تي", "mark": false },
+    "618": { "text": "ثم", "mark": false },
+    "619": {
+      "text": "فى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M962 560Q962 668 922 680H914Q872 648 826 648H818Q656 648 602 792L594 824Q607 978 644.5 1018.0Q682 1058 746 1072Q888 1067 948 960Q1010 814 1010 704V608Q1010 464 986.0 428.0Q962 392 946 392ZM631 1472Q744 1451 791 1408V1370Q730 1248 714 1248Q567 1297 567 1318Q567 1373 631 1472Z"
+        },
+        {
+          "source": [1],
+          "path": "M946 392Q946 365 1050 336Q1092 319 1098 232V176Q1059 -14 946 -128Q725 -368 514 -368H434Q273 -338 170 -224Q114 -168 81.0 -55.0Q48 58 58 144Q58 298 202 528Q294 620 298 576Q298 547 162 328Q122 192 153.0 93.0Q184 -6 250 -56Q389 -152 506 -152H530Q737 -152 986 80L994 88V96Q994 136 706 176Q696 248 711.0 323.0Q726 398 794 408Q900 408 962 560Z"
+        }
+      ]
+    },
+    "620": { "text": "في", "mark": false },
+    "621": { "text": "لج", "mark": false },
+    "622": { "text": "لح", "mark": false },
+    "623": { "text": "لخ", "mark": false },
+    "624": { "text": "لم", "mark": false },
+    "625": {
+      "text": "لى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M887 448 791 1024Q823 1216 857 1246L863 1216Q905 1081 975 960V936Q975 875 943 784L951 552V512Q951 443 919 336Z"
+        },
+        {
+          "source": [1],
+          "path": "M919 336Q1056 288 1087 216Q1096 197 1095 176Q1061 -9 975 -104Q832 -282 665 -344Q602 -368 543 -368H519Q293 -368 143 -144L135 -128Q93 -62 71 120Q69 220 91.0 278.0Q113 336 158.5 417.5Q204 499 279 568H295Q311 568 311 544Q163 304 167 168Q167 -13 415 -120Q485 -146 551 -144Q745 -144 975 56Q867 134 781.0 130.0Q695 126 695 144V152L719 344Q887 402 887 448Z"
+        }
+      ]
+    },
+    "626": { "text": "لي", "mark": false },
+    "627": { "text": "نم", "mark": false },
+    "628": {
+      "text": "نى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M941 504Q933 556 717 776Q706 964 719.5 978.5Q733 993 749 984Q1005 761 1005 592Q999 481 957 400L939 376ZM715 1409Q747 1409 868 1332Q868 1284 791 1179Q638 1228 638 1268Q642 1304 715 1409Z"
+        },
+        {
+          "source": [1],
+          "path": "M939 376Q1109 335 1109 264V184Q1109 -14 805 -264Q658 -368 461 -368Q351 -343 303.5 -318.0Q256 -293 189 -208Q69 -48 69 88Q69 412 277 608Q314 634 309 600Q309 571 189 376Q141 279 141 192Q141 68 317 -80Q442 -149 589 -136Q763 -136 1021 104L869 152Q825 163 733 176V184Q727 385 837 408Q917 451 941 504Z"
+        }
+      ]
+    },
+    "629": { "text": "ني", "mark": false },
+    "630": { "text": "يم", "mark": false },
+    "631": { "text": "يى", "mark": false },
+    "632": { "text": " ٌّ", "mark": false },
+    "633": { "text": " ٍّ", "mark": false },
+    "634": { "text": " َّ", "mark": false },
+    "635": { "text": " ُّ", "mark": false },
+    "636": { "text": " ِّ", "mark": false },
+    "637": {
+      "text": "بر",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M712 446Q906 446 936 590Q948 790 984 790Q998 790 1040 534Q1141 235 1474 229L1475 0H1448Q1162 6 992 302L960 446Q940 446 928 350Q856 222 736 222ZM878 -17H904Q1030 -89 1032 -100Q970 -235 949 -241Q877 -241 808 -171Q821 -102 878 -17Z"
+        },
+        {
+          "source": [1],
+          "path": "M736 222H664Q664 -18 528 -106Q380 -210 88 -210Q48 -201 48 -178V-170Q54 -150 312 -50Q592 88 592 182Q592 226 480 334Q440 382 440 462V470Q440 598 464 598H472Q594 446 688 446H712Z"
+        }
+      ]
+    },
+    "638": {
+      "text": "بن",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M1190 488Q1330 488 1414 584L1406 648Q1406 766 1454 840Q1476 840 1518 432Q1569 212 1866 228L1853 0Q1573 -20 1462 256Q1444 448 1422 448Q1372 256 1166 256ZM1313 -104H1339Q1465 -176 1467 -187Q1405 -322 1384 -328Q1312 -328 1243 -258Q1256 -189 1313 -104Z"
+        },
+        {
+          "source": [1],
+          "path": "M1166 256 1142 264 1110 16Q1042 -166 806 -320Q692 -368 638 -368H574Q200 -368 70 40L62 160Q62 302 182 536L286 624H294L310 608L190 416Q142 306 142 224Q142 -24 462 -128L606 -144Q862 -144 1062 96L1078 152Q1078 236 958 408L950 464Q950 624 974 624H982Q1066 488 1166 488H1190ZM578 411H591Q738 365 738 328Q685 181 661 181L514 245V264Q527 355 578 411Z"
+        }
+      ]
+    },
+    "639": {
+      "text": "بى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M704 200 696 240Q694 468 832 600Q1003 776 1152 776Q1232 754 1232 728L1208 536Q1218 373 1440 373H1504V145Q1488 144 1472 144Q1355 144 1272.5 178.5Q1190 213 1163.0 298.5Q1136 384 1144 544L1072 560Q789 528 760 384ZM1147 -93H1173Q1299 -165 1301 -176Q1239 -311 1218 -317Q1146 -317 1077 -247Q1090 -178 1147 -93Z"
+        },
+        {
+          "source": [1],
+          "path": "M760 384Q811 328 1032 328Q1088 288 1088 248V208Q1088 3 943.0 -169.0Q798 -341 512 -368Q241 -351 104 -56Q78 0 72 104Q69 155 72 200Q109 410 264 568L296 592L312 576Q143 311 144 208Q145 37 336 -88Q444 -152 560 -152Q801 -152 1024 88Q704 110 704 200Z"
+        }
+      ]
+    },
+    "640": { "text": "بي", "mark": false },
+    "641": {
+      "text": "تر",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M705 446Q899 446 929 590Q941 790 977 790Q991 790 1033 534Q1134 233 1471 227L1468 0H1441Q1155 6 985 302L953 446Q933 446 921 350Q849 222 729 222ZM1030 1122Q1090 1122 1177 1039Q1177 1005 1094 904Q1046 904 953 968Q953 1024 1030 1122ZM806 1090H831Q958 1018 959 1007Q897 872 876 866Q804 866 735 936Q748 1005 806 1090Z"
+        },
+        {
+          "source": [1],
+          "path": "M729 222H657Q657 -18 521 -106Q373 -210 81 -210Q41 -201 41 -178V-170Q47 -150 305 -50Q585 88 585 182Q585 226 473 334Q433 382 433 462V470Q433 598 457 598H465Q587 446 681 446H705Z"
+        }
+      ]
+    },
+    "642": {
+      "text": "تن",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M1197 488Q1337 488 1421 584L1413 648Q1413 834 1439 873Q1480 873 1525 432Q1578 213 1861 227L1860 0Q1580 -20 1469 256Q1451 448 1429 448Q1379 256 1173 256ZM1413 1135Q1461 1135 1531 1068Q1531 1042 1464 961Q1426 961 1351 1012Q1352 1057 1413 1135ZM1234 1109H1254Q1356 1052 1357 1043Q1307 935 1290 930Q1232 931 1177 987Q1188 1042 1234 1109Z"
+        },
+        {
+          "source": [1],
+          "path": "M1173 256 1149 264 1117 16Q1049 -166 813 -320Q699 -368 645 -368H581Q207 -368 77 40L69 160Q69 302 189 536L293 624H301L317 608L197 416Q149 306 149 224Q149 -24 469 -128L613 -144Q869 -144 1069 96L1085 152Q1085 236 965 408L957 464Q957 624 981 624H989Q1073 488 1173 488H1197ZM585 411H598Q745 365 745 328Q692 181 668 181L521 245V264Q534 355 585 411Z"
+        }
+      ]
+    },
+    "643": {
+      "text": "تى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M704 200 696 240Q694 468 832 600Q1003 776 1152 776Q1232 754 1232 728L1200 552Q1210 396 1438 378L1501 373L1504 145Q1488 144 1472 144Q1355 144 1272.5 178.5Q1190 213 1163.0 298.5Q1136 384 1144 544L1072 560Q789 528 760 384ZM1107 1158H1126Q1238 1096 1248 1075Q1190 928 1158 928Q1046 974 1037 998V1011Q1037 1062 1107 1158ZM870 1133H883Q954 1121 1030 1043V1037Q984 894 947 890Q810 952 800 979Q800 1042 870 1133Z"
+        },
+        {
+          "source": [1],
+          "path": "M760 384Q811 328 1032 328Q1088 288 1088 248V208Q1088 3 943.0 -169.0Q798 -341 512 -368Q241 -351 104 -56Q78 0 72 104Q69 155 72 200Q109 410 264 568L296 592L312 576Q143 311 144 208Q145 37 336 -88Q444 -152 560 -152Q801 -152 1024 88Q704 110 704 200Z"
+        }
+      ]
+    },
+    "644": { "text": "تي", "mark": false },
+    "645": {
+      "text": "نى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M704 200 696 240Q694 468 832 600Q1003 776 1152 776Q1232 754 1232 728L1200 552Q1210 368 1442 372L1501 373L1504 145Q1488 144 1472 144Q1355 144 1272.5 178.5Q1190 213 1163.0 298.5Q1136 384 1144 544L1072 560Q789 528 760 384ZM1119 1161H1145Q1271 1089 1273 1078Q1211 943 1190 937Q1118 937 1049 1007Q1062 1076 1119 1161Z"
+        },
+        {
+          "source": [1],
+          "path": "M760 384Q811 328 1032 328Q1088 288 1088 248V208Q1088 3 943.0 -169.0Q798 -341 512 -368Q241 -351 104 -56Q78 0 72 104Q69 155 72 200Q109 410 264 568L296 592L312 576Q143 311 144 208Q145 37 336 -88Q444 -152 560 -152Q801 -152 1024 88Q704 110 704 200Z"
+        }
+      ]
+    },
+    "646": { "text": "ني", "mark": false },
+    "647": {
+      "text": "ير",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M719 446Q913 446 943 590Q955 790 991 790Q1005 790 1047 534Q1149 234 1481 228L1482 0H1455Q1169 6 999 302L967 446Q947 446 935 350Q863 222 743 222ZM1007 -1Q1067 -1 1154 -84Q1154 -118 1071 -219Q1023 -219 930 -155Q930 -99 1007 -1ZM783 -33H808Q935 -105 936 -116Q874 -251 853 -257Q781 -257 712 -187Q725 -118 783 -33Z"
+        },
+        {
+          "source": [1],
+          "path": "M743 222H671Q671 -18 535 -106Q387 -210 95 -210Q55 -201 55 -178V-170Q61 -150 319 -50Q599 88 599 182Q599 226 487 334Q447 382 447 462V470Q447 598 471 598H479Q601 446 695 446H719Z"
+        }
+      ]
+    },
+    "648": {
+      "text": "ين",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M1204 488Q1344 488 1428 584L1420 648Q1420 766 1468 840Q1490 840 1532 432Q1585 214 1866 228L1867 0Q1587 -20 1476 256Q1458 448 1436 448Q1386 256 1180 256ZM1482 -85Q1542 -85 1629 -168Q1629 -202 1546 -303Q1498 -303 1405 -239Q1405 -183 1482 -85ZM1258 -117H1283Q1410 -189 1411 -200Q1349 -335 1328 -341Q1256 -341 1187 -271Q1200 -202 1258 -117Z"
+        },
+        {
+          "source": [1],
+          "path": "M1180 256 1156 264 1124 16Q1056 -166 820 -320Q706 -368 652 -368H588Q214 -368 84 40L76 160Q76 302 196 536L300 624H308L324 608L204 416Q156 306 156 224Q156 -24 476 -128L620 -144Q876 -144 1076 96L1092 152Q1092 236 972 408L964 464Q964 624 988 624H996Q1080 488 1180 488H1204ZM592 411H605Q752 365 752 328Q699 181 675 181L528 245V264Q541 355 592 411Z"
+        }
+      ]
+    },
+    "649": { "text": "يى", "mark": false },
+    "650": { "text": "بج", "mark": false },
+    "651": { "text": "ا", "mark": false },
+    "652": {
+      "text": "آ",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M573 0H553Q263 0 193 408L145 1184Q175 1352 209 1376H217Q233 1376 233 1352Q233 558 337 348Q443 231 573 229Z"
+        },
+        {
+          "source": [1],
+          "path": "M535 1754 540 1749Q523 1659 448 1579Q369 1508 248 1508L162 1523Q146 1446 136 1446L64 1564Q-3 1619 -2 1630Q9 1743 34 1743Q136 1626 290 1626Q434 1626 535 1754Z"
+        }
+      ]
+    },
+    "653": { "text": "أ", "mark": false },
+    "654": { "text": "إ", "mark": false },
+    "655": { "text": "تح", "mark": false },
+    "656": { "text": "تخ", "mark": false },
+    "657": { "text": "تم", "mark": false },
+    "658": { "text": "ثم", "mark": false },
+    "659": { "text": "جم", "mark": false },
+    "660": { "text": "حم", "mark": false },
+    "661": { "text": "خم", "mark": false },
+    "662": { "text": "سم", "mark": false },
+    "663": { "text": "ك", "mark": false },
+    "664": { "text": "ک", "mark": false },
+    "665": { "text": "گ", "mark": false },
+    "666": { "text": "لم", "mark": false },
+    "667": {
+      "text": "يهم",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M1688 348Q1916 348 2184 516L2240 620Q2254 635 2256 612L2248 572L2249 544Q2266 299 2605 331L2604 102H2489Q2234 106 2200 332V364L2208 404Q2136 272 1936 220ZM2251 -31Q2291 -33 2404 -121V-140L2315 -262Q2252 -262 2174 -185V-172Q2174 -130 2251 -31ZM2033 -44 2174 -134Q2174 -170 2091 -281Q2023 -281 1950 -191Q2004 -44 2033 -44Z"
+        },
+        {
+          "source": [1],
+          "path": "M1936 220 1816 180Q1830 166 1840 20Q1840 -252 1696 -252H1688Q1448 -252 1312 100H1232L1296 324Q1351 656 1584 796L1648 812H1656Q1748 812 1760 652V644Q1760 530 1680 348H1688ZM1376 372V364H1384Q1542 403 1607.0 454.0Q1672 505 1672 556Q1672 608 1600 620Q1504 620 1376 372ZM1440 148Q1536 12 1696 12H1720L1760 20V28Q1760 96 1675.5 134.0Q1591 172 1496 164Q1440 162 1440 148Z"
+        },
+        {
+          "source": [2],
+          "path": "M1232 100Q1144 100 1056 140Q906 -76 720 -76Q562 -76 504 60H496Q496 -14 336 -100Q226 -132 84 -162Q1 -168 76 -122L496 172Q529 395 584.0 466.5Q639 538 736 556H776Q844 556 1024 396Q1154 324 1240 324H1296ZM592 316Q592 214 800 188Q875 190 942 224Q907 303 744 364Q608 360 592 316Z"
+        }
+      ]
+    },
+    "668": {
+      "text": "تهم",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M1688 348Q1916 348 2184 516L2240 620Q2254 635 2256 612L2248 572L2249 544Q2266 299 2605 331L2604 102H2489Q2234 106 2200 332V364L2208 404Q2136 272 1936 220ZM2258 983Q2298 982 2411 894V874L2322 753Q2259 753 2181 830V842Q2181 884 2258 983ZM2036 966 2177 877Q2177 840 2094 730Q2027 730 1953 819Q2007 966 2036 966Z"
+        },
+        {
+          "source": [1],
+          "path": "M1936 220 1816 180Q1830 166 1840 20Q1840 -252 1696 -252H1688Q1448 -252 1312 100H1232L1296 324Q1351 656 1584 796L1648 812H1656Q1748 812 1760 652V644Q1760 530 1680 348H1688ZM1376 372V364H1384Q1542 403 1607.0 454.0Q1672 505 1672 556Q1672 608 1600 620Q1504 620 1376 372ZM1440 148Q1536 12 1696 12H1720L1760 20V28Q1760 96 1675.5 134.0Q1591 172 1496 164Q1440 162 1440 148Z"
+        },
+        {
+          "source": [2],
+          "path": "M1232 100Q1144 100 1056 140Q906 -76 720 -76Q562 -76 504 60H496Q496 -14 336 -100Q226 -132 84 -162Q1 -168 76 -122L496 172Q529 395 584.0 466.5Q639 538 736 556H776Q844 556 1024 396Q1154 324 1240 324H1296ZM592 316Q592 214 800 188Q875 190 942 224Q907 303 744 364Q608 360 592 316Z"
+        }
+      ]
+    },
+    "669": {
+      "text": "نهم",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M1688 348Q1916 348 2184 516L2240 620Q2254 635 2256 612L2248 572L2250 544Q2267 299 2606 331L2604 102H2489Q2234 106 2200 332V364L2208 404Q2136 272 1936 220ZM2173 1002Q2213 1001 2326 913V893L2237 772Q2174 772 2096 849V861Q2096 903 2173 1002Z"
+        },
+        {
+          "source": [1],
+          "path": "M1936 220 1816 180Q1830 166 1840 20Q1840 -252 1696 -252H1688Q1448 -252 1312 100H1232L1296 324Q1351 656 1584 796L1648 812H1656Q1748 812 1760 652V644Q1760 530 1680 348H1688ZM1376 372V364H1384Q1542 403 1607.0 454.0Q1672 505 1672 556Q1672 608 1600 620Q1504 620 1376 372ZM1440 148Q1536 12 1696 12H1720L1760 20V28Q1760 96 1675.5 134.0Q1591 172 1496 164Q1440 162 1440 148Z"
+        },
+        {
+          "source": [2],
+          "path": "M1232 100Q1144 100 1056 140Q906 -76 720 -76Q562 -76 504 60H496Q496 -14 336 -100Q226 -132 84 -162Q1 -168 76 -122L496 172Q529 395 584.0 466.5Q639 538 736 556H776Q844 556 1024 396Q1154 324 1240 324H1296ZM592 316Q592 214 800 188Q875 190 942 224Q907 303 744 364Q608 360 592 316Z"
+        }
+      ]
+    },
+    "670": { "text": "ثهم", "mark": false },
+    "671": {
+      "text": "بهم",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M1688 348Q1916 348 2184 516L2240 620Q2254 635 2256 612L2248 572L2249 544Q2266 299 2605 331L2604 102H2489Q2234 106 2200 332V364L2208 404Q2136 272 1936 220ZM2170 -29Q2210 -30 2323 -118V-138L2234 -259Q2171 -259 2093 -182V-170Q2093 -128 2170 -29Z"
+        },
+        {
+          "source": [1],
+          "path": "M1936 220 1816 180Q1830 166 1840 20Q1840 -252 1696 -252H1688Q1448 -252 1312 100H1232L1296 324Q1351 656 1584 796L1648 812H1656Q1748 812 1760 652V644Q1760 530 1680 348H1688ZM1376 372V364H1384Q1542 403 1607.0 454.0Q1672 505 1672 556Q1672 608 1600 620Q1504 620 1376 372ZM1440 148Q1536 12 1696 12H1720L1760 20V28Q1760 96 1675.5 134.0Q1591 172 1496 164Q1440 162 1440 148Z"
+        },
+        {
+          "source": [2],
+          "path": "M1232 100Q1144 100 1056 140Q906 -76 720 -76Q562 -76 504 60H496Q496 -14 336 -100Q226 -132 84 -162Q1 -168 76 -122L496 172Q529 395 584.0 466.5Q639 538 736 556H776Q844 556 1024 396Q1154 324 1240 324H1296ZM592 316Q592 214 800 188Q875 190 942 224Q907 303 744 364Q608 360 592 316Z"
+        }
+      ]
+    },
+    "672": { "text": "پهم", "mark": false },
+    "673": { "text": "ٹهم", "mark": false },
+    "674": {
+      "text": "ىهم",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M1688 348Q1916 348 2184 516L2240 620Q2254 635 2256 612L2248 572V564Q2265 300 2605 331L2604 102H2489Q2234 106 2200 332V364L2208 404Q2136 272 1936 220Z"
+        },
+        {
+          "source": [1],
+          "path": "M1936 220 1816 180Q1830 166 1840 20Q1840 -252 1696 -252H1688Q1448 -252 1312 100H1232L1296 324Q1351 656 1584 796L1648 812H1656Q1748 812 1760 652V644Q1760 530 1680 348H1688ZM1376 372V364H1384Q1542 403 1607.0 454.0Q1672 505 1672 556Q1672 608 1600 620Q1504 620 1376 372ZM1440 148Q1536 12 1696 12H1720L1760 20V28Q1760 96 1675.5 134.0Q1591 172 1496 164Q1440 162 1440 148Z"
+        },
+        {
+          "source": [2],
+          "path": "M1232 100Q1144 100 1056 140Q906 -76 720 -76Q562 -76 504 60H496Q496 -14 336 -100Q226 -132 84 -162Q1 -168 76 -122L496 172Q529 395 584.0 466.5Q639 538 736 556H776Q844 556 1024 396Q1154 324 1240 324H1296ZM592 316Q592 214 800 188Q875 190 942 224Q907 303 744 364Q608 360 592 316Z"
+        }
+      ]
+    },
+    "675": { "text": "نم", "mark": false },
+    "676": { "text": "هم", "mark": false },
+    "677": { "text": "يج", "mark": false },
+    "678": { "text": "يح", "mark": false },
+    "679": { "text": "يخ", "mark": false },
+    "680": { "text": "يم", "mark": false },
+    "681": { "text": "ـَّ", "mark": false },
+    "682": { "text": "ـُّ", "mark": false },
+    "683": { "text": "ـِّ", "mark": false },
+    "684": { "text": "شم", "mark": false },
+    "685": { "text": "اً", "mark": false },
+    "686": { "text": "اً", "mark": false },
+    "687": { "text": "﴾", "mark": false },
+    "688": { "text": "﴿", "mark": false },
+    "689": { "text": "لمح", "mark": false },
+    "690": { "text": "لله", "mark": false },
+    "691": { "text": "صلى الله عليه وسلم", "mark": false },
+    "692": { "text": "جل جلاله", "mark": false },
+    "693": { "text": "﷽", "mark": false },
+    "694": { "text": " ً", "mark": false },
+    "695": { "text": "ـً", "mark": false },
+    "696": { "text": " ٌ", "mark": false },
+    "697": { "text": " ٍ", "mark": false },
+    "698": { "text": " َ", "mark": false },
+    "699": { "text": "ـَ", "mark": false },
+    "700": { "text": " ُ", "mark": false },
+    "701": { "text": "ـُ", "mark": false },
+    "702": { "text": " ِ", "mark": false },
+    "703": { "text": "ـِ", "mark": false },
+    "704": { "text": " ّ", "mark": false },
+    "705": { "text": "ـّ", "mark": false },
+    "706": { "text": " ْ", "mark": false },
+    "707": { "text": "ـْ", "mark": false },
+    "708": { "text": "ء", "mark": false },
+    "709": { "text": "آ", "mark": false },
+    "710": {
+      "text": "آ",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M627 0Q393 -8 288 215Q237 300 192 1361V1377Q222 1553 280 1553L320 1561Q394 1561 544 1513V1497Q536 1473 496 1473H360Q318 1473 280 1425Q317 504 389.0 358.0Q461 212 627 228Z"
+        },
+        {
+          "source": [1],
+          "path": "M570 1922 575 1917Q558 1827 483 1747Q404 1676 283 1676L197 1691Q181 1614 171 1614L99 1732Q32 1787 33 1798Q44 1911 69 1911Q171 1794 325 1794Q469 1794 570 1922Z"
+        }
+      ]
+    },
+    "711": { "text": "أ", "mark": false },
+    "712": { "text": "أ", "mark": false },
+    "713": { "text": "ؤ", "mark": false },
+    "714": { "text": "ؤ", "mark": false },
+    "715": { "text": "إ", "mark": false },
+    "716": { "text": "إ", "mark": false },
+    "717": { "text": "ئ", "mark": false },
+    "718": { "text": "ئ", "mark": false },
+    "719": { "text": "ئ", "mark": false },
+    "720": { "text": "ئ", "mark": false },
+    "721": { "text": "ا", "mark": false },
+    "722": { "text": "ب", "mark": false },
+    "723": { "text": "ب", "mark": false },
+    "724": { "text": "ب", "mark": false },
+    "725": { "text": "ب", "mark": false },
+    "726": { "text": "ة", "mark": false },
+    "727": { "text": "ة", "mark": false },
+    "728": { "text": "ت", "mark": false },
+    "729": { "text": "ت", "mark": false },
+    "730": { "text": "ت", "mark": false },
+    "731": { "text": "ت", "mark": false },
+    "732": { "text": "ث", "mark": false },
+    "733": { "text": "ث", "mark": false },
+    "734": { "text": "ث", "mark": false },
+    "735": { "text": "ث", "mark": false },
+    "736": { "text": "ج", "mark": false },
+    "737": { "text": "ج", "mark": false },
+    "738": { "text": "ج", "mark": false },
+    "739": { "text": "ج", "mark": false },
+    "740": { "text": "ح", "mark": false },
+    "741": { "text": "ح", "mark": false },
+    "742": { "text": "ح", "mark": false },
+    "743": { "text": "ح", "mark": false },
+    "744": { "text": "خ", "mark": false },
+    "745": { "text": "خ", "mark": false },
+    "746": { "text": "خ", "mark": false },
+    "747": { "text": "خ", "mark": false },
+    "748": { "text": "د", "mark": false },
+    "749": { "text": "د", "mark": false },
+    "750": { "text": "ذ", "mark": false },
+    "751": { "text": "ذ", "mark": false },
+    "752": { "text": "ر", "mark": false },
+    "753": { "text": "ر", "mark": false },
+    "754": { "text": "ز", "mark": false },
+    "755": { "text": "ز", "mark": false },
+    "756": { "text": "س", "mark": false },
+    "757": { "text": "س", "mark": false },
+    "758": { "text": "س", "mark": false },
+    "759": { "text": "س", "mark": false },
+    "760": { "text": "ش", "mark": false },
+    "761": { "text": "ش", "mark": false },
+    "762": { "text": "ش", "mark": false },
+    "763": { "text": "ش", "mark": false },
+    "764": { "text": "ص", "mark": false },
+    "765": { "text": "ص", "mark": false },
+    "766": { "text": "ص", "mark": false },
+    "767": { "text": "ص", "mark": false },
+    "768": { "text": "ض", "mark": false },
+    "769": { "text": "ض", "mark": false },
+    "770": { "text": "ض", "mark": false },
+    "771": { "text": "ض", "mark": false },
+    "772": { "text": "ط", "mark": false },
+    "773": { "text": "ط", "mark": false },
+    "774": { "text": "ط", "mark": false },
+    "775": { "text": "ط", "mark": false },
+    "776": { "text": "ظ", "mark": false },
+    "777": { "text": "ظ", "mark": false },
+    "778": { "text": "ظ", "mark": false },
+    "779": { "text": "ظ", "mark": false },
+    "780": { "text": "ع", "mark": false },
+    "781": { "text": "ع", "mark": false },
+    "782": { "text": "ع", "mark": false },
+    "783": { "text": "ع", "mark": false },
+    "784": { "text": "غ", "mark": false },
+    "785": { "text": "غ", "mark": false },
+    "786": { "text": "غ", "mark": false },
+    "787": { "text": "غ", "mark": false },
+    "788": { "text": "ف", "mark": false },
+    "789": { "text": "ف", "mark": false },
+    "790": { "text": "ف", "mark": false },
+    "791": { "text": "ف", "mark": false },
+    "792": { "text": "ق", "mark": false },
+    "793": { "text": "ق", "mark": false },
+    "794": { "text": "ق", "mark": false },
+    "795": { "text": "ق", "mark": false },
+    "796": { "text": "ك", "mark": false },
+    "797": { "text": "ك", "mark": false },
+    "798": { "text": "ك", "mark": false },
+    "799": { "text": "ك", "mark": false },
+    "800": { "text": "ل", "mark": false },
+    "801": { "text": "ل", "mark": false },
+    "802": { "text": "ل", "mark": false },
+    "803": { "text": "ل", "mark": false },
+    "804": { "text": "م", "mark": false },
+    "805": { "text": "م", "mark": false },
+    "806": { "text": "م", "mark": false },
+    "807": { "text": "م", "mark": false },
+    "808": { "text": "ن", "mark": false },
+    "809": { "text": "ن", "mark": false },
+    "810": { "text": "ن", "mark": false },
+    "811": { "text": "ن", "mark": false },
+    "812": { "text": "ه", "mark": false },
+    "813": { "text": "ه", "mark": false },
+    "814": { "text": "ه", "mark": false },
+    "815": { "text": "ه", "mark": false },
+    "816": { "text": "و", "mark": false },
+    "817": { "text": "و", "mark": false },
+    "818": { "text": "ى", "mark": false },
+    "819": { "text": "ى", "mark": false },
+    "820": { "text": "ي", "mark": false },
+    "821": { "text": "ي", "mark": false },
+    "822": { "text": "ي", "mark": false },
+    "823": { "text": "ي", "mark": false },
+    "824": {
+      "text": "لآ",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M1018 1200 1082 1008Q1130 964 1130 936L1074 696L1082 568Q1082 97 746 -80Q473 -168 362 -168L354 -160V-144L522 -64Q624 -17 794 88Q978 260 1002 328L982 664L962 1000Q994 1200 1018 1200Z"
+        },
+        {
+          "source": [1],
+          "path": "M154 1192Q246 1187 690 792Q850 583 850 440Q842 223 826 168Q791 149 794 184L802 240V280Q802 512 426 784Q412 667 394 656Q328 780 154 952V960L138 1176Z"
+        },
+        {
+          "source": [2],
+          "path": "M525 1602 530 1597Q513 1507 438 1427Q359 1356 238 1356L152 1371Q136 1294 126 1294L54 1412Q-13 1467 -12 1478Q-1 1591 24 1591Q126 1474 280 1474Q424 1474 525 1602Z"
+        }
+      ]
+    },
+    "825": {
+      "text": "لآ",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M1275 0H1269Q1087 0 973 232H965Q907 12 725 -96Q569 -168 301 -168L293 -160V-152Q299 -130 613 0Q780 82 893 224Q925 264 949 344Q909 768 909 976Q925 1168 957 1168Q987 1168 1021 536Q1020 249 1276 229Z"
+        },
+        {
+          "source": [1],
+          "path": "M173 1256Q271 1256 573 952Q805 672 805 424V360Q799 192 773 192L757 208V304Q757 532 421 864L381 888Q359 808 341 808L149 1048L157 1248L165 1256Z"
+        },
+        {
+          "source": [2],
+          "path": "M519 1642 524 1637Q507 1547 432 1467Q353 1396 232 1396L146 1411Q130 1334 120 1334L48 1452Q-19 1507 -18 1518Q-7 1631 18 1631Q120 1514 274 1514Q418 1514 519 1642Z"
+        }
+      ]
+    },
+    "826": { "text": "لأ", "mark": false },
+    "827": { "text": "لأ", "mark": false },
+    "828": { "text": "لإ", "mark": false },
+    "829": { "text": "لإ", "mark": false },
+    "830": {
+      "text": "لا",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M956 1200 1020 1008Q1068 964 1068 936L1012 696L1020 568Q1020 97 684 -80Q411 -168 300 -168L292 -160V-144L460 -64Q562 -17 732 88Q916 260 940 328L920 664L900 1000Q932 1200 956 1200Z"
+        },
+        {
+          "source": [1],
+          "path": "M92 1192Q184 1187 628 792Q788 583 788 440Q780 223 764 168Q729 149 732 184L740 240V280Q740 512 364 784Q350 667 332 656Q266 780 92 952V960L76 1176Z"
+        }
+      ]
+    },
+    "831": {
+      "text": "لا",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M1223 0H1217Q1035 0 921 232H913Q855 12 673 -96Q517 -168 249 -168L241 -160V-152Q247 -130 561 0Q728 82 841 224Q873 264 897 344Q857 768 857 976Q873 1168 905 1168Q935 1168 969 536Q968 249 1222 229Z"
+        },
+        {
+          "source": [1],
+          "path": "M121 1256Q219 1256 521 952Q753 672 753 424V360Q747 192 721 192L705 208V304Q705 532 369 864L329 888Q307 808 289 808L97 1048L105 1248L113 1256Z"
+        }
+      ]
+    },
+    "832": { "text": "", "mark": false },
+    "833": { "text": "", "mark": false },
+    "834": { "text": "", "mark": false },
+    "835": { "text": "", "mark": false },
+    "836": { "text": "", "mark": false },
+    "837": { "text": "", "mark": false },
+    "838": { "text": "", "mark": false },
+    "839": { "text": "", "mark": false },
+    "840": { "text": "", "mark": false },
+    "841": { "text": "", "mark": false },
+    "842": { "text": "", "mark": false },
+    "843": { "text": "", "mark": false },
+    "844": { "text": "", "mark": false },
+    "845": { "text": "", "mark": false },
+    "846": { "text": "", "mark": false },
+    "847": { "text": "", "mark": false },
+    "848": { "text": "", "mark": false },
+    "849": { "text": "", "mark": false },
+    "850": { "text": "", "mark": false },
+    "851": { "text": "", "mark": false },
+    "852": { "text": "", "mark": false },
+    "853": { "text": "", "mark": false },
+    "854": { "text": "", "mark": false },
+    "855": { "text": "", "mark": false },
+    "856": { "text": "", "mark": false },
+    "857": { "text": "", "mark": false },
+    "858": { "text": "", "mark": false },
+    "859": { "text": "", "mark": false },
+    "860": {
+      "text": "لله",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M1242 262Q1316 222 1386 222Q1498 250 1498 280L1410 648Q1436 816 1458 816Q1482 816 1570 384Q1570 8 1346 8Q1174 8 1106 208Z"
+        },
+        {
+          "source": [1],
+          "path": "M1106 208V216H1090Q1040 0 882 0V214Q1082 254 1082 360L1050 624Q1098 872 1138 872L1154 856L1146 776V728Q1146 344 1242 262Z"
+        },
+        {
+          "source": [2],
+          "path": "M882 0Q682 0 602 216L594 264H586Q540 160 306 160H218Q90 160 90 272Q90 542 546 752Q590 952 618 952Q650 952 666 456Q704 214 882 214ZM202 400Q264 376 314 376H330Q536 376 578 440L562 656H554Q202 500 202 400Z"
+        }
+      ]
+    },
+    "861": { "text": "ّٰ", "mark": true },
+    "862": { "text": " ٮ", "mark": true },
+    "863": { "text": "ٮ", "mark": false },
+    "864": { "text": "ى", "mark": false },
+    "865": { "text": "ى", "mark": false },
+    "866": { "text": "ے", "mark": false },
+    "867": { "text": "", "mark": false },
+    "868": { "text": "", "mark": false },
+    "869": { "text": "ھ", "mark": false },
+    "870": { "text": "ہ", "mark": false },
+    "871": { "text": "ہ", "mark": false },
+    "872": { "text": "ہ", "mark": false },
+    "873": { "text": "ٹ", "mark": false },
+    "874": { "text": "ٹ", "mark": false },
+    "875": { "text": "ٹ", "mark": false },
+    "876": { "text": "ڈ", "mark": false },
+    "877": { "text": "ڑ", "mark": false },
+    "878": { "text": "ں", "mark": false },
+    "879": { "text": "لٱ", "mark": false },
+    "880": { "text": "لٱ", "mark": false },
+    "881": { "text": "ڪ", "mark": false },
+    "882": { "text": "ڪ", "mark": false },
+    "883": { "text": "ڪ", "mark": false },
+    "884": { "text": "ً", "mark": true },
+    "885": { "text": "ٌ", "mark": true },
+    "886": { "text": "ٍ", "mark": true },
+    "887": { "text": "ٲٓ", "mark": false },
+    "888": {
+      "text": "لى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M931 479V512Q867 857 867 1192Q867 1314 931 1408H939Q951 1408 962 904Q964 808 1050 646Q1120 564 1210 538L1211 311Q1209 310 1207.5 310.0Q1206 310 1204 309Q1069 354 995 464Q991 385 923 327ZM1211 311Z"
+        },
+        {
+          "source": [1],
+          "path": "M923 327Q1080 302 1118 199L1124 152Q1124 9 884 -232Q741 -368 556 -368H516Q263 -368 108 -64Q68 14 76 120Q91 327 140 392Q216 527 308 568H316L324 560V544Q324 516 164 288L156 224Q156 -7 332 -88Q418 -136 564 -152Q783 -152 1036 72Q933 112 740 144L732 152V160Q756 368 796 368Q923 399 931 479Z"
+        }
+      ]
+    },
+    "889": { "text": "ک", "mark": false },
+    "890": { "text": "ک", "mark": false },
+    "891": { "text": "گ", "mark": false },
+    "892": { "text": "", "mark": false },
+    "893": { "text": "گ", "mark": false },
+    "894": {
+      "text": "تى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M941 504Q933 556 717 776Q706 964 719.5 978.5Q733 993 749 984Q1005 761 1005 592Q999 481 957 400L939 376ZM818 1365Q903 1321 953 1276Q938 1207 863 1129H857Q769 1165 735 1212V1225Q793 1365 818 1365ZM525 1318H531L666 1248V1235Q666 1212 589 1088Q471 1121 454 1158Z"
+        },
+        {
+          "source": [1],
+          "path": "M939 376Q1109 335 1109 264V184Q1109 -14 805 -264Q658 -368 461 -368Q351 -343 303.5 -318.0Q256 -293 189 -208Q69 -48 69 88Q69 412 277 608Q314 634 309 600Q309 571 189 376Q141 279 141 192Q141 68 317 -80Q442 -149 589 -136Q763 -136 1021 104L869 152Q825 163 733 176V184Q727 385 837 408Q917 451 941 504Z"
+        }
+      ]
+    },
+    "895": { "text": "ع", "mark": false },
+    "896": { "text": "غ", "mark": false },
+    "897": { "text": "ئ", "mark": false },
+    "898": { "text": "ي", "mark": false },
+    "899": { "text": "ب", "mark": false },
+    "900": { "text": "ت", "mark": false },
+    "901": { "text": "ث", "mark": false },
+    "902": { "text": "ٹ", "mark": false },
+    "903": { "text": "پ", "mark": false },
+    "904": {
+      "text": "عى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M766 456Q861 552 878 552V560Q742 643 742 784V840Q779 1128 1022 1128Q1137 1117 1231.5 1036.5Q1326 956 1326 936V928L1302 904Q1178 960 1086 960L1040 961Q910 960 838 904Q838 784 1166 728L1478 832V824Q1478 741 1414 688Q1378 645 1270 608Q865 458 798 368Z"
+        },
+        {
+          "source": [1],
+          "path": "M798 368V360Q1094 333 1094 272L1100 174Q1110 71 1030 -64Q796 -368 526 -368H518Q299 -368 126 -152Q70 -55 70 72Q62 393 222 544Q288 600 278 544Q252 456 204.0 380.0Q156 304 150 192V184Q150 -42 422 -128Q512 -144 598 -144Q782 -144 1006 48V88Q718 114 718 192V264Q718 406 766 456Z"
+        }
+      ]
+    },
+    "905": { "text": "غى", "mark": false },
+    "906": { "text": "هى", "mark": false },
+    "907": {
+      "text": "مى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M689 352Q689 520 1025 672L1033 680V688L1025 712L1009 856V928Q1009 1016 1065 1094H1073Q1159 1104 1269.0 1022.0Q1379 940 1398.0 897.0Q1417 854 1417 832Q1417 739 1329 624Q797 451 777 368ZM1081 848Q1097 812 1097 744V712L1225 760V768L1089 848Z"
+        },
+        {
+          "source": [1],
+          "path": "M777 368Q967 350 1041 328Q1200 283 1089 64Q960 -138 854.0 -233.0Q748 -328 521 -368H505Q179 -368 81 -64Q55 80 65 184Q65 350 217 544Q263 588 273 560Q273 522 169 352Q137 286 137 224V192Q137 -95 505 -144H593Q757 -144 1009 96Q689 120 689 176V320V352Z"
+        }
+      ]
+    },
+    "908": {
+      "text": "کى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M921 488Q921 502 921 520Q921 561 785 680L633 824L625 832Q617 936 636.0 1038.0Q655 1140 753 1200Q1292 1530 1330 1535L1338 1527V1519Q1248 1363 1178 1199Q1148 1159 1154 1199L1170 1303Q926 1163 713 1000Q714 983 857 848Q918 790 952.5 727.0Q987 664 993 560Q977 438 937 368Z"
+        },
+        {
+          "source": [1],
+          "path": "M937 368Q1007 359 1057.0 331.5Q1107 304 1113 200V176Q1113 140 1049 -16Q960 -182 721 -312Q627 -368 449 -368Q379 -355 337.0 -337.5Q295 -320 199 -240Q65 -100 65 104Q55 355 233 504L289 542Q345 566 305 512Q145 326 137 176Q137 40 305 -80Q337 -103 441 -128L505 -136H521Q780 -136 1001 96L737 160Q737 392 809 392Q857 392 921 488Z"
+        }
+      ]
+    },
+    "909": { "text": "گى", "mark": false },
+    "910": { "text": "طى", "mark": false },
+    "911": { "text": "ظى", "mark": false },
+    "912": { "text": "صى", "mark": false },
+    "913": {
+      "text": "ضى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M686 288Q692 446 737.5 526.5Q783 607 849.5 657.5Q916 708 1005.0 738.0Q1094 768 1142.0 760.0Q1190 752 1190 712Q1166 670 1166 600Q1166 539 1294 472L1326 464L1350 456Q1387 557 1534 720Q1620 823 1736 834Q1929 814 1966 680L1974 640V600Q1974 501 1923.0 429.5Q1872 358 1756.5 291.0Q1641 224 1430 224L1334 232L1286 72Q1260 32 1254 72L1278 240Q1102 331 1102 448V520Q1102 542 1022 552Q878 552 750 424ZM1426 1145 1548 1062 1554 1036V1030Q1481 896 1471 895Q1368 939 1330 978V1017Q1356 1054 1362 1087Q1378 1145 1426 1145ZM1454 456Q1622 461 1646 472Q1854 518 1902 584Q1797 664 1726 664Q1561 664 1454 464Z"
+        },
+        {
+          "source": [1],
+          "path": "M750 424V408Q800 384 966 376Q1067 375 1070 208Q1037 4 958 -88Q756 -339 526 -368H438Q193 -368 78 -56L62 64Q66 403 278 584Q344 624 310 568Q148 331 144 192Q134 -94 494 -152Q737 -170 990 104V120Q933 142 750 160Q694 196 686 288Z"
+        }
+      ]
+    },
+    "914": { "text": "جى", "mark": false },
+    "915": {
+      "text": "حى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M646 320Q646 436 750 584Q823 650 1118 768V784L854 824Q768 804 710 728Q668 632 654 632Q611 617 630 696Q652 788 710 872Q804 976 862 976H910Q1119 944 1358 920L1478 928L1486 920V904Q1427 720 1334 720Q1094 659 774 464Q744 438 750 384Z"
+        },
+        {
+          "source": [1],
+          "path": "M750 384Q884 372 966 360Q1029 347 1042.5 292.0Q1056 237 1038 112Q1003 -38 830 -208Q642 -368 518 -368H478Q314 -368 166 -192Q62 -70 62 88V96Q62 329 198 560Q250 608 286 608L294 600V592Q294 566 238.0 487.0Q182 408 159.0 308.0Q136 208 147.0 132.5Q158 57 254 -48Q368 -144 510 -144Q718 -144 950 80L958 88V96L950 104L926 112V120L918 112Q646 158 646 208V320Z"
+        }
+      ]
+    },
+    "916": { "text": "خى", "mark": false },
+    "917": { "text": "چى", "mark": false },
+    "918": {
+      "text": "سى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M759 520Q979 746 1167 752Q1215 752 1215 720L1199 648V624Q1278 528 1375 528H1383Q1512 528 1535 680Q1557 752 1575 752Q1591 752 1599 704L1583 640Q1638 550 1706.5 544.0Q1775 538 1791 592Q1799 762 1831 768Q1865 766 1855 600Q1836 336 1727 336H1687Q1618 336 1527 440Q1471 304 1367 304H1327Q1209 337 1163.0 397.5Q1117 458 1103 544Q927 521 783 408Z"
+        },
+        {
+          "source": [1],
+          "path": "M783 408Q762 387 743 360Q743 309 1015 296Q1103 249 1103 168Q1103 -43 783 -288Q640 -368 567 -368H511Q184 -368 71 8Q55 136 71.0 249.5Q87 363 167 496Q229 576 263 576Q297 576 279 544Q146 343 135 200Q135 1 375 -112L447 -136Q490 -152 591 -152Q752 -152 983 40L991 48V64Q703 80 679 152Q662 191 663 256Q689 430 759 520Z"
+        }
+      ]
+    },
+    "919": {
+      "text": "شى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M759 520Q979 746 1167 752Q1215 752 1215 720L1199 648V624Q1278 528 1375 528H1383Q1512 528 1535 680Q1557 752 1575 752Q1591 752 1599 704L1583 640Q1638 550 1706.5 544.0Q1775 538 1791 592Q1799 762 1831 768Q1865 766 1855 600Q1836 336 1727 336H1687Q1618 336 1527 440Q1471 304 1367 304H1327Q1209 337 1163.0 397.5Q1117 458 1103 544Q927 521 783 408ZM1501 1294H1507Q1561 1294 1648 1198Q1648 1167 1565 1057H1545Q1432 1129 1430 1140V1146Q1430 1198 1501 1294ZM1673 1095Q1758 1050 1808 1006Q1793 937 1718 858H1712Q1624 895 1590 942V954Q1648 1095 1673 1095ZM1437 1057H1443L1577 986V974Q1577 950 1501 826Q1383 860 1366 897Z"
+        },
+        {
+          "source": [1],
+          "path": "M783 408Q762 387 743 360Q743 309 1015 296Q1103 249 1103 168Q1103 -43 783 -288Q640 -368 567 -368H511Q184 -368 71 8Q55 136 71.0 249.5Q87 363 167 496Q229 576 263 576Q297 576 279 544Q146 343 135 200Q135 1 375 -112L447 -136Q490 -152 591 -152Q752 -152 983 40L991 48V64Q703 80 679 152Q662 191 663 256Q689 430 759 520Z"
+        }
+      ]
+    },
+    "920": { "text": "", "mark": false },
+    "921": { "text": "", "mark": false },
+    "922": { "text": "", "mark": false },
+    "923": { "text": "ن", "mark": false },
+    "924": { "text": "سے", "mark": false },
+    "925": { "text": "شے", "mark": false },
+    "926": { "text": "طے", "mark": false },
+    "927": { "text": "ظے", "mark": false },
+    "928": { "text": "صے", "mark": false },
+    "929": { "text": "ضے", "mark": false },
+    "930": { "text": "مے", "mark": false },
+    "931": { "text": "هے", "mark": false },
+    "932": { "text": "حے", "mark": false },
+    "933": { "text": "خے", "mark": false },
+    "934": { "text": "جے", "mark": false },
+    "935": { "text": "چے", "mark": false },
+    "936": { "text": "تے", "mark": false },
+    "937": { "text": "ثے", "mark": false },
+    "938": { "text": "نے", "mark": false },
+    "939": { "text": "بے", "mark": false },
+    "940": { "text": "پے", "mark": false },
+    "941": { "text": "يے", "mark": false },
+    "942": { "text": "ئے", "mark": false },
+    "943": { "text": "ٹے", "mark": false },
+    "944": { "text": "کے", "mark": false },
+    "945": { "text": "گے", "mark": false },
+    "946": { "text": "فے", "mark": false },
+    "947": { "text": "قے", "mark": false },
+    "948": { "text": "عے", "mark": false },
+    "949": { "text": "غے", "mark": false },
+    "950": {
+      "text": "قى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M961 560Q961 668 921 680H913Q871 648 825 648H817Q655 648 601 792L593 824Q606 978 643.5 1018.0Q681 1058 745 1072Q887 1067 947 960Q1009 814 1009 704V608Q1009 464 985.0 428.0Q961 392 945 392ZM823 1501Q908 1457 958 1412Q943 1343 868 1265H862Q774 1301 740 1348V1361Q798 1501 823 1501ZM587 1463H593L727 1393V1380Q727 1357 651 1233Q533 1266 516 1303Z"
+        },
+        {
+          "source": [1],
+          "path": "M945 392Q945 365 1049 336Q1091 319 1097 232V176Q1058 -14 945 -128Q724 -368 513 -368H433Q272 -338 169 -224Q113 -168 80.0 -55.0Q47 58 57 144Q57 298 201 528Q293 620 297 576Q297 547 161 328Q121 192 152.0 93.0Q183 -6 249 -56Q388 -152 505 -152H529Q736 -152 985 80L993 88V96Q993 136 705 176Q695 248 710.0 323.0Q725 398 793 408Q899 408 961 560Z"
+        }
+      ]
+    },
+    "951": { "text": "قي", "mark": false },
+    "952": {
+      "text": "جی",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M664 256Q664 563 1120 664Q1147 670 1152 680V696Q1016 744 904 760Q758 760 712 608Q709 598 699 592Q688 584 688 600Q685 774 824 888Q884 937 942 928Q999 920 1296 824Q1428 792 1560 792L1568 784V768Q1515 592 1392 592Q1216 550 1216 528L1208 496Q1312 298 1610 333L1609 104Q1254 80 1168 320Q1143 460 1160 528Q800 426 800 344ZM1180 -24Q1265 -68 1315 -113Q1300 -182 1225 -260H1219Q1131 -224 1097 -177V-164Q1155 -24 1180 -24Z"
+        },
+        {
+          "source": [1],
+          "path": "M800 344H808Q1039 336 1080 224V208Q1080 60 928 -144Q693 -368 568 -368H496Q193 -368 72 0Q55 84 56 168Q56 442 304 624Q342 645 333 611Q150 339 156 318Q128 224 160.5 131.5Q193 39 264 -48Q373 -152 584 -152Q756 -152 984 72V80Q734 103 696 176Q670 204 664 256Z"
+        }
+      ]
+    },
+    "953": {
+      "text": "حى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M664 256Q664 563 1120 664Q1147 670 1152 680V696Q1016 744 904 760Q758 760 712 608Q709 598 699 592Q688 584 688 600Q685 774 824 888Q884 937 942 928Q999 920 1296 824Q1428 792 1560 792L1568 784V768Q1515 592 1392 592Q1216 550 1216 528L1208 496Q1312 298 1610 333L1609 104Q1254 80 1168 320Q1143 460 1160 528Q800 426 800 344Z"
+        },
+        {
+          "source": [1],
+          "path": "M800 344H808Q1039 336 1080 224V208Q1080 60 928 -144Q693 -368 568 -368H496Q193 -368 72 0Q56 79 56 159Q56 163 56 168Q56 442 304 624Q342 645 333 611Q150 339 156 318Q128 224 160.5 131.5Q193 39 264 -48Q373 -152 584 -152Q756 -152 984 72V80Q734 103 696 176Q670 204 664 256Z"
+        }
+      ]
+    },
+    "954": { "text": "خى", "mark": false },
+    "955": { "text": "چى", "mark": false },
+    "956": {
+      "text": "قى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M908 536V544Q878 581 852 712Q843 884 899.5 953.0Q956 1022 1068 1032H1084Q1261 997 1286.0 892.0Q1311 787 1284 688L1236 560L1404 550L1548 547L1547 318H1348Q1197 318 1004 440Q949 440 836 368ZM932 752Q1048 608 1100 608Q1220 638 1220 672Q1170 792 1028 792H1020Q932 780 932 752ZM1107 1458Q1192 1414 1242 1369Q1227 1300 1152 1222H1146Q1058 1258 1024 1305V1318Q1082 1458 1107 1458ZM871 1420H877L1011 1350V1337Q1011 1314 935 1190Q817 1223 800 1260Z"
+        },
+        {
+          "source": [1],
+          "path": "M836 368V360Q1116 360 1124 232V224Q1101 -35 895 -218Q722 -358 548 -368H540Q215 -362 84 16Q68 62 64 128L60 192Q60 419 260 632Q356 676 332 600Q148 368 148 216Q148 -71 524 -136L604 -144Q808 -124 1036 80Q1036 115 780 128Q740 130 740 160V248Q740 432 828 496L908 536Z"
+        }
+      ]
+    },
+    "957": {
+      "text": "فى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M908 536V544Q878 581 852 712Q843 884 899.5 953.0Q956 1022 1068 1032H1084Q1261 997 1286.0 892.0Q1311 787 1284 688L1236 560L1402 552L1548 547L1547 318H1348Q1197 318 1004 440Q949 440 836 368ZM996 1466Q1095 1421 1137 1370Q1137 1337 1054 1236Q985 1236 919 1306Q919 1373 996 1466ZM932 752Q1048 608 1100 608Q1220 638 1220 672Q1170 792 1028 792H1020Q932 780 932 752Z"
+        },
+        {
+          "source": [1],
+          "path": "M836 368V360Q1116 360 1124 232V224Q1101 -35 895 -218Q722 -358 548 -368H540Q215 -362 84 16Q68 62 64 128L60 192Q60 419 260 632Q356 676 332 600Q148 368 148 216Q148 -71 524 -136L604 -144Q808 -124 1036 80Q1036 115 780 128Q740 130 740 160V248Q740 432 828 496L908 536Z"
+        }
+      ]
+    },
+    "958": {
+      "text": "مى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M816 544Q973 648 1088 648Q1144 656 1192 648V656Q1216 727 1232 728Q1275 731 1264 688L1248 624Q1248 549 1330 472Q1430 376 1670 388L1671 159Q1507 155 1408 232Q1395 88 1320 88H1304Q1157 130 1144 264V288L1160 392Q1160 472 1040 480Q897 480 784 360Z"
+        },
+        {
+          "source": [1],
+          "path": "M784 360Q1056 323 1056 280L1088 232V216Q1088 58 960 -136Q720 -368 544 -368H488Q173 -368 64 -24L56 64V128Q56 397 264 576H272L288 560V552Q288 528 192 400Q120 293 120 200V184Q120 -35 400 -128L536 -144H560Q797 -144 1000 72V80Q688 114 688 184V216Q688 467 816 544Z"
+        }
+      ]
+    },
+    "959": {
+      "text": "سى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M668 296Q668 581 1036 736Q1111 755 1150 747Q1191 738 1188 712L1161 504Q1165 418 1213.0 394.5Q1261 371 1300 376Q1379 376 1436 536L1444 544H1452Q1468 528 1476 440Q1524 384 1588 384Q1660 384 1692 568L1716 592Q1743 592 1764 472Q1800 385 1970 381H1995L1993 152H1940Q1787 152 1700 328Q1669 238 1656 223Q1610 168 1564 168H1540Q1468 168 1412 272H1396Q1353 152 1276 152H1268Q1141 152 1076 336Q1067 391 1092 536Q1053 553 1012 544Q899 544 748 400Z"
+        },
+        {
+          "source": [1],
+          "path": "M748 400V392Q748 354 945 335Q1056 314 1068 192Q1068 -87 708 -320Q615 -368 540 -368H484Q172 -368 68 -8L60 72V152Q60 334 236 560Q257 587 292 592H300Q316 592 316 568Q165 373 136 214Q124 -28 388 -128Q417 -144 540 -152Q769 -152 996 80Q996 125 876.5 132.5Q757 140 713 171Q668 203 668 256V296Z"
+        }
+      ]
+    },
+    "960": {
+      "text": "شى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M664 296Q664 581 1032 736Q1107 755 1146 747Q1187 738 1184 712L1157 504Q1161 418 1209.0 394.5Q1257 371 1296 376Q1375 376 1432 536L1440 544H1448Q1464 528 1472 440Q1520 384 1584 384Q1656 384 1688 568L1712 592Q1739 592 1760 472Q1798 385 1963 381H1989V152H1936Q1783 152 1696 328Q1665 238 1652 223Q1606 168 1560 168H1536Q1464 168 1408 272H1392Q1349 152 1272 152H1264Q1137 152 1072 336Q1063 391 1088 536Q1049 553 1008 544Q895 544 744 400ZM1457 1281H1464Q1604 1222 1604 1173Q1541 1057 1496 1057Q1411 1089 1374 1134Q1401 1226 1457 1281ZM1604 1083Q1677 1069 1745 987Q1694 865 1649 853Q1577 885 1521 929L1438 821Q1291 872 1291 897Q1291 953 1368 1057Q1496 997 1528 961Q1544 1024 1604 1083Z"
+        },
+        {
+          "source": [1],
+          "path": "M744 400V392Q744 354 941 335Q1052 314 1064 192Q1064 -87 704 -320Q611 -368 536 -368H480Q168 -368 64 -8L56 72V152Q56 334 232 560Q253 587 288 592H296Q312 592 312 568Q161 373 132 214Q120 -28 384 -128Q413 -144 536 -152Q765 -152 992 80Q992 125 872.5 132.5Q753 140 709 171Q664 203 664 256V296Z"
+        }
+      ]
+    },
+    "961": {
+      "text": "عى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M697 296Q697 502 1001 608L1009 616V624Q911 692 833 704H825L793 696Q761 704 761 728Q761 904 985 904H1057Q1385 904 1385 784Q1347 677 1265 576V568Q1404 429 1530 429H1571L1572 200H1537Q1253 200 1113 504H1105Q785 404 785 360Z"
+        },
+        {
+          "source": [1],
+          "path": "M785 360V352L841 343L953 336Q1085 336 1115 247L1121 184Q1060 -70 921 -184Q731 -368 553 -368H529Q224 -368 97 -16Q69 114 73 208Q73 438 273 600Q349 661 313 576Q313 561 177 360Q154 326 145 248Q145 81 289 -56Q430 -152 553 -152Q816 -152 1025 80V88Q697 102 697 168V296Z"
+        }
+      ]
+    },
+    "962": {
+      "text": "غى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M688 296Q688 502 992 608L1000 616V624Q902 692 824 704H816L784 696Q752 704 752 728Q752 904 976 904H1048Q1376 904 1376 784Q1338 677 1256 576V568Q1408 429 1521 429H1564L1563 200H1528Q1244 200 1104 504H1096Q776 404 776 360ZM1043 1324Q1147 1284 1184 1241V1235Q1167 1177 1107 1088Q1050 1088 966 1171Q978 1231 1043 1324Z"
+        },
+        {
+          "source": [1],
+          "path": "M776 360V352L832 343L944 336Q1076 336 1106 247L1112 184Q1051 -70 912 -184Q722 -368 544 -368H520Q215 -368 88 -16Q60 114 64 208Q64 438 264 600Q340 661 304 576Q304 561 168 360Q145 326 136 248Q136 81 280 -56Q421 -152 544 -152Q807 -152 1016 80V88Q688 102 688 168V296Z"
+        }
+      ]
+    },
+    "963": {
+      "text": "هى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M877 488 1133 592Q1133 784 1397 1016Q1438 1040 1477 1040H1501Q1605 1015 1605 872Q1581 710 1542 656V648H1550Q1699 633 1860 642L1861 413H1645L1652 342L1653 272Q1630 48 1525 48L1477 40Q1367 40 1229 160Q1123 267 1093 400H1077Q1022 400 893 360ZM1213 608H1221Q1509 641 1509 736V752Q1509 797 1453 840H1437Q1307 840 1213 608ZM1237 392Q1334 272 1493 272H1533Q1573 272 1573 288Q1573 408 1373 408H1349Z"
+        },
+        {
+          "source": [1],
+          "path": "M893 360V352Q1093 335 1093 248L1101 208Q1088 -42 916.0 -200.5Q744 -359 565 -368H493Q204 -368 77 -8L69 88V176Q69 409 277 584Q296 600 306.0 590.0Q316 580 301 560Q141 340 141 224V216Q141 -40 413 -128Q449 -144 517 -144H557Q776 -144 1013 80Q983 104 773 136Q733 162 733 200V248Q733 430 877 488Z"
+        }
+      ]
+    },
+    "964": {
+      "text": "طى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M824 448Q872 595 928 672V736Q928 867 880 1368Q928 1544 944 1544Q965 1536 1040 1296L1000 1176L1008 848L1000 776Q1195 984 1368 984Q1596 967 1608 816Q1608 680 1536 576H1544Q1660 619 1816 620L1817 391Q1486 401 1272 360Q1235 353 1160 344Q1118 339 1048 336Q877 327 816 304ZM912 488H928Q1051 499 1307 569Q1388 582 1488 672L1496 680V688Q1444 784 1352 784H1312Q1091 784 912 488Z"
+        },
+        {
+          "source": [1],
+          "path": "M816 304V296Q1040 296 1040 216Q1040 -183 576 -360L488 -368H424Q118 -368 56 56V136Q56 291 170 446Q250 527 264 520L272 512V504Q272 462 202.5 380.0Q133 298 141 156V132Q166 -8 258.5 -80.0Q351 -152 488 -152Q715 -152 936 40Q936 64 688 112L672 136V176Q672 382 824 448Z"
+        }
+      ]
+    },
+    "965": { "text": "ظى", "mark": false },
+    "966": {
+      "text": "صى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M691 344Q691 485 891 656Q990 726 1115 736Q1183 734 1203 688V680Q1203 642 1194 614Q1185 584 1209.5 544.0Q1234 504 1307 504Q1538 824 1723 824H1755Q1926 824 1963 696V648Q1963 550 1896 486Q1876 467 1864 462L2012 460Q2012 460 2106 452L2107 223Q2049 223 1851 224H1803L1745 223Q1337 236 1275 264Q1244 202 1211 184Q1147 166 1205 270L1211 288V296Q1111 354 1110 416L1115 488Q1118 528 995 528H963Q840 518 793 459Q768 428 755 384ZM1379 464 1539 448Q1715 448 1883 544Q1883 609 1707 656Q1537 656 1379 464Z"
+        },
+        {
+          "source": [1],
+          "path": "M755 384Q755 355 1003 320L1011 312Q1027 312 1061.5 281.0Q1096 250 1091 176V152Q1091 66 923 -160Q779 -319 547 -368H491Q239 -368 91 -56Q60 48 67 120Q67 320 259 560Q293 592 323 592H339V584Q325 519 195 336Q137 241 139 200Q151 -90 507 -152H579Q789 -152 1011 64Q1023 87 1013 94Q771 127 736.5 173.5Q702 220 691 296V344Z"
+        }
+      ]
+    },
+    "967": {
+      "text": "ضى",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M687 344Q687 485 887 656Q986 726 1111 736Q1179 734 1199 688V680Q1199 642 1190 614Q1181 584 1205.5 544.0Q1230 504 1303 504Q1534 824 1719 824H1751Q1922 824 1959 696V648Q1959 550 1892 486Q1872 467 1860 462L2013 459L2104 452L2103 223Q2045 223 1847 224H1799L1741 223Q1333 236 1271 264Q1240 202 1207 184Q1143 166 1201 270L1207 288V296Q1107 354 1106 416L1111 488Q1114 528 991 528H959Q836 518 789 459Q764 428 751 384ZM1375 464 1535 448Q1711 448 1879 544Q1879 609 1703 656Q1533 656 1375 464ZM1622 1226Q1726 1186 1763 1143V1137Q1746 1079 1686 990Q1629 990 1545 1073Q1557 1133 1622 1226Z"
+        },
+        {
+          "source": [1],
+          "path": "M751 384Q751 355 999 320L1007 312Q1023 312 1057.5 281.0Q1092 250 1087 176V152Q1087 66 919 -160Q775 -319 543 -368H487Q235 -368 87 -56Q56 48 63 120Q63 320 255 560Q289 592 319 592H335V584Q321 519 191 336Q133 241 135 200Q147 -90 503 -152H575Q785 -152 1007 64Q1019 87 1009 94Q767 127 732.5 173.5Q698 220 687 296V344Z"
+        }
+      ]
+    },
+    "968": { "text": "کى", "mark": false },
+    "969": { "text": "گى", "mark": false },
+    "970": {
+      "text": "نز",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M708 446Q902 446 932 590Q944 790 980 790Q994 790 1036 534Q1138 235 1471 229V0H1444Q1158 6 988 302L956 446Q936 446 924 350Q852 222 732 222ZM918 1159H944Q1070 1087 1072 1076Q1010 941 989 935Q917 935 848 1005Q861 1074 918 1159Z"
+        },
+        {
+          "source": [1],
+          "path": "M732 222H660Q660 -18 524 -106Q376 -210 84 -210Q44 -201 44 -178V-170Q50 -150 308 -50Q588 88 588 182Q588 226 476 334Q436 382 436 462V470Q436 598 460 598H468Q590 446 684 446H708ZM453 1009H479Q605 937 607 926Q545 791 524 785Q452 785 383 855Q396 924 453 1009Z"
+        }
+      ]
+    },
+    "971": { "text": "", "mark": false },
+    "972": { "text": "", "mark": false },
+    "973": { "text": "", "mark": false },
+    "974": { "text": "۝", "mark": false },
+    "975": { "text": "۝", "mark": false },
+    "976": { "text": "", "mark": false },
+    "977": { "text": "۰", "mark": true },
+    "978": { "text": "۱", "mark": true },
+    "979": { "text": "۲", "mark": true },
+    "980": { "text": "۳", "mark": true },
+    "981": { "text": "۴", "mark": true },
+    "982": { "text": "۵", "mark": true },
+    "983": { "text": "۶", "mark": true },
+    "984": { "text": "۷", "mark": true },
+    "985": { "text": "۸", "mark": true },
+    "986": { "text": "۹", "mark": true },
+    "987": { "text": "۰", "mark": true },
+    "988": { "text": "۱", "mark": true },
+    "989": { "text": "۲", "mark": true },
+    "990": { "text": "۳", "mark": true },
+    "991": { "text": "۴", "mark": true },
+    "992": { "text": "۵", "mark": true },
+    "993": { "text": "۶", "mark": true },
+    "994": { "text": "۷", "mark": true },
+    "995": { "text": "۸", "mark": true },
+    "996": { "text": "۹", "mark": true },
+    "997": { "text": "", "mark": false },
+    "998": { "text": "ا۟", "mark": false },
+    "999": { "text": " ", "mark": true },
+    "1000": { "text": "  ", "mark": true },
+    "1001": { "text": "    ", "mark": true },
+    "1002": { "text": "     ", "mark": true },
+    "1003": { "text": "", "mark": false },
+    "1004": { "text": "", "mark": false },
+    "1005": { "text": "", "mark": false },
+    "1006": { "text": "ئی", "mark": false },
+    "1007": { "text": "ئي", "mark": false },
+    "1008": { "text": "ئی", "mark": false },
+    "1009": { "text": "ئي", "mark": false },
+    "1010": { "text": "", "mark": false },
+    "1011": { "text": "", "mark": false },
+    "1012": { "text": "", "mark": false },
+    "1013": {
+      "text": "لن",
+      "mark": false,
+      "parts": [
+        {
+          "source": [0],
+          "path": "M1154 448Q1324 448 1378 600Q1342 1009 1306 1418Q1338 1594 1362 1594Q1369 1594 1434 816Q1471 551 1538 437Q1627 333 1792 342V113Q1496 104 1418 416L1402 480Q1384 394 1354 344Q1282 224 1082 224Z"
+        },
+        {
+          "source": [1],
+          "path": "M1082 224 1058 232Q1068 207 1066 160Q1026 -68 914 -192Q743 -368 586 -368H546Q314 -349 194 -200Q58 -50 58 152Q58 424 226 576Q268 602 288 596Q310 589 266 536Q130 372 130 272Q130 40 339 -96Q458 -174 636 -146Q1002 -39 1002 200Q954 304 874 400V544Q874 604 898 608Q1012 448 1106 448H1154ZM532 394Q588 394 672 298V291Q672 256 602 150Q519 178 468 227V240Q504 394 532 394Z"
+        }
+      ]
+    },
+    "1014": { "text": "", "mark": false },
+    "1015": { "text": "", "mark": false },
+    "1016": { "text": "", "mark": false },
+    "1017": { "text": "", "mark": false },
+    "1018": { "text": "", "mark": false },
+    "1019": { "text": "", "mark": false },
+    "1020": { "text": "", "mark": false },
+    "1021": { "text": "", "mark": false },
+    "1022": { "text": "", "mark": false },
+    "1023": { "text": "", "mark": false },
+    "1024": { "text": "", "mark": false },
+    "1025": { "text": "", "mark": false },
+    "1026": { "text": "", "mark": false },
+    "1027": { "text": "", "mark": false },
+    "1028": { "text": "", "mark": false },
+    "1029": { "text": "", "mark": false },
+    "1030": { "text": "", "mark": false },
+    "1031": { "text": "", "mark": false },
+    "1032": { "text": "", "mark": false },
+    "1033": { "text": "", "mark": false },
+    "1034": { "text": "", "mark": false },
+    "1035": { "text": "ګ", "mark": false },
+    "1036": { "text": "ګ", "mark": false },
+    "1037": { "text": "ټ", "mark": false },
+    "1038": { "text": "ټ", "mark": false },
+    "1039": { "text": "ټ", "mark": false },
+    "1040": { "text": "څ", "mark": false },
+    "1041": { "text": "څ", "mark": false },
+    "1042": { "text": "څ", "mark": false },
+    "1043": { "text": "ځ", "mark": false },
+    "1044": { "text": "ځ", "mark": false },
+    "1045": { "text": "ځ", "mark": false },
+    "1046": { "text": "ډ", "mark": false },
+    "1047": { "text": "ړ", "mark": false },
+    "1048": { "text": "ږ", "mark": false },
+    "1049": { "text": "ښ", "mark": false },
+    "1050": { "text": "ښ", "mark": false },
+    "1051": { "text": "ښ", "mark": false },
+    "1052": { "text": "ګ", "mark": false },
+    "1053": { "text": "ګ", "mark": false },
+    "1054": { "text": "ګ", "mark": false },
+    "1055": { "text": "ڼ", "mark": false },
+    "1056": { "text": "ڼ", "mark": false },
+    "1057": { "text": "ڼ", "mark": false },
+    "1058": { "text": "ۍ", "mark": false },
+    "1059": { "text": "ې", "mark": false },
+    "1060": { "text": "ې", "mark": false },
+    "1061": { "text": "ې", "mark": false },
+    "1062": { "text": "ګى", "mark": false },
+    "1063": { "text": "ګى", "mark": false },
+    "1064": { "text": "ټ", "mark": false },
+    "1065": { "text": "", "mark": false },
+    "1066": { "text": "", "mark": false },
+    "1067": { "text": "", "mark": false },
+    "1068": { "text": "", "mark": false },
+    "1069": { "text": "", "mark": false },
+    "1070": { "text": "", "mark": false },
+    "1071": { "text": "", "mark": false },
+    "1072": { "text": "", "mark": false },
+    "1073": { "text": "", "mark": false },
+    "1074": { "text": "", "mark": false },
+    "1075": { "text": "", "mark": false },
+    "1076": { "text": "", "mark": false },
+    "1077": { "text": "", "mark": false },
+    "1078": { "text": "", "mark": false },
+    "1079": { "text": "", "mark": false },
+    "1080": { "text": "", "mark": false },
+    "1081": { "text": "", "mark": false },
+    "1082": { "text": "", "mark": false },
+    "1083": { "text": "", "mark": false },
+    "1084": { "text": "", "mark": false },
+    "1085": { "text": "", "mark": false },
+    "1086": { "text": "", "mark": false },
+    "1087": { "text": "", "mark": false },
+    "1088": { "text": "", "mark": false },
+    "1089": { "text": "", "mark": false },
+    "1090": { "text": "", "mark": false },
+    "1091": { "text": "", "mark": false },
+    "1092": { "text": "", "mark": false },
+    "1093": { "text": "", "mark": false },
+    "1094": { "text": "", "mark": false },
+    "1095": { "text": "", "mark": false },
+    "1096": { "text": "", "mark": false },
+    "1097": { "text": "", "mark": false },
+    "1098": { "text": "", "mark": false },
+    "1099": { "text": "", "mark": false },
+    "1100": { "text": "", "mark": false },
+    "1101": { "text": "", "mark": false },
+    "1102": { "text": "", "mark": false },
+    "1103": { "text": "", "mark": false },
+    "1104": { "text": "", "mark": false },
+    "1105": { "text": "", "mark": false },
+    "1106": { "text": "", "mark": false },
+    "1107": { "text": "", "mark": false },
+    "1108": { "text": "", "mark": false },
+    "1109": { "text": "", "mark": false },
+    "1110": { "text": "", "mark": false },
+    "1111": { "text": "", "mark": false },
+    "1112": { "text": "", "mark": false },
+    "1113": { "text": "", "mark": false },
+    "1114": { "text": "", "mark": false },
+    "1115": { "text": "", "mark": false },
+    "1116": { "text": "", "mark": false },
+    "1117": { "text": "", "mark": false },
+    "1118": { "text": "", "mark": false }
+  }
+}

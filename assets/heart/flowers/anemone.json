@@ -1,0 +1,422 @@
+[
+ {
+  "id": "0.1",
+  "kind": "spray",
+  "rect": [
+   1183,
+   1060,
+   669,
+   477
+  ],
+  "base": [
+   484.4,
+   454.8
+  ],
+  "angle": -2.066,
+  "reach": 537.6,
+  "bare": 62.7,
+  "bloom": 0.702,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "anemone"
+ },
+ {
+  "id": "0.2",
+  "kind": "spray",
+  "rect": [
+   0,
+   0,
+   613,
+   872
+  ],
+  "base": [
+   586.9,
+   747.0
+  ],
+  "angle": -2.308,
+  "reach": 800.4,
+  "bare": 104.3,
+  "bloom": 0.626,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "anemone"
+ },
+ {
+  "id": "0.2-m",
+  "kind": "spray",
+  "rect": [
+   0,
+   875,
+   613,
+   872
+  ],
+  "base": [
+   586.9,
+   125.0
+  ],
+  "angle": 2.308,
+  "reach": 800.4,
+  "bare": 104.3,
+  "bloom": 0.626,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "anemone"
+ },
+ {
+  "id": "0.3",
+  "kind": "spray",
+  "rect": [
+   1766,
+   598,
+   617,
+   426
+  ],
+  "base": [
+   594.8,
+   229.9
+  ],
+  "angle": -3.132,
+  "reach": 575.9,
+  "bare": 88.3,
+  "bloom": 0.672,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "anemone"
+ },
+ {
+  "id": "0.4",
+  "kind": "spray",
+  "rect": [
+   616,
+   0,
+   549,
+   832
+  ],
+  "base": [
+   526.7,
+   426.4
+  ],
+  "angle": -3.031,
+  "reach": 551.3,
+  "bare": 93.4,
+  "bloom": 0.626,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "anemone"
+ },
+ {
+  "id": "0.5",
+  "kind": "spray",
+  "rect": [
+   2435,
+   0,
+   607,
+   527
+  ],
+  "base": [
+   304.2,
+   502.3
+  ],
+  "angle": -1.552,
+  "reach": 486.3,
+  "bare": 108.7,
+  "bloom": 0.638,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "anemone"
+ },
+ {
+  "id": "0.5-m",
+  "kind": "spray",
+  "rect": [
+   2435,
+   530,
+   607,
+   527
+  ],
+  "base": [
+   302.8,
+   502.3
+  ],
+  "angle": 4.694,
+  "reach": 486.3,
+  "bare": 108.7,
+  "bloom": 0.638,
+  "size": 1.0,
+  "own_sheet": 0,
+  "flower": "anemone"
+ },
+ {
+  "id": "2.0",
+  "kind": "spray",
+  "rect": [
+   1168,
+   0,
+   595,
+   666
+  ],
+  "base": [
+   470.5,
+   640.2
+  ],
+  "angle": -2.017,
+  "reach": 695.5,
+  "bare": 120.8,
+  "bloom": 0.472,
+  "size": 1.0,
+  "own_sheet": 2,
+  "flower": "anemone"
+ },
+ {
+  "id": "2.0-m",
+  "kind": "spray",
+  "rect": [
+   1766,
+   0,
+   666,
+   595
+  ],
+  "base": [
+   640.2,
+   470.5
+  ],
+  "angle": -2.695,
+  "reach": 695.5,
+  "bare": 120.8,
+  "bloom": 0.472,
+  "size": 1.0,
+  "own_sheet": 2,
+  "flower": "anemone"
+ },
+ {
+  "id": "2.1-m",
+  "kind": "spray",
+  "rect": [
+   1183,
+   669,
+   514,
+   348
+  ],
+  "base": [
+   495.1,
+   172.9
+  ],
+  "angle": -3.134,
+  "reach": 478.4,
+  "bare": 87.5,
+  "bloom": 0.613,
+  "size": 1.0,
+  "own_sheet": 2,
+  "flower": "anemone"
+ },
+ {
+  "id": "2.3",
+  "kind": "spray",
+  "rect": [
+   616,
+   835,
+   564,
+   759
+  ],
+  "base": [
+   543.1,
+   392.9
+  ],
+  "angle": -3.13,
+  "reach": 524.8,
+  "bare": 100.9,
+  "bloom": 0.204,
+  "size": 1.0,
+  "own_sheet": 2,
+  "flower": "anemone"
+ },
+ {
+  "id": "2.4-m",
+  "kind": "spray",
+  "rect": [
+   1422,
+   1872,
+   358,
+   160
+  ],
+  "base": [
+   347.3,
+   69.3
+  ],
+  "angle": 3.096,
+  "reach": 338.2,
+  "bare": 55.0,
+  "bloom": 0.456,
+  "size": 1.0,
+  "own_sheet": 2,
+  "flower": "anemone"
+ },
+ {
+  "id": "2.5",
+  "kind": "spray",
+  "rect": [
+   1855,
+   1481,
+   398,
+   537
+  ],
+  "base": [
+   189.5,
+   511.2
+  ],
+  "angle": -1.545,
+  "reach": 490.4,
+  "bare": 87.0,
+  "bloom": 0.571,
+  "size": 1.0,
+  "own_sheet": 2,
+  "flower": "anemone"
+ },
+ {
+  "id": "2.5-m",
+  "kind": "spray",
+  "rect": [
+   2256,
+   1481,
+   398,
+   537
+  ],
+  "base": [
+   208.5,
+   511.2
+  ],
+  "angle": 4.687,
+  "reach": 490.4,
+  "bare": 87.0,
+  "bloom": 0.571,
+  "size": 1.0,
+  "own_sheet": 2,
+  "flower": "anemone"
+ },
+ {
+  "id": "1.0",
+  "kind": "buds",
+  "rect": [
+   1855,
+   1027,
+   526,
+   451
+  ],
+  "base": [
+   235.7,
+   428.5
+  ],
+  "angle": -1.473,
+  "reach": 418.2,
+  "bare": 61.0,
+  "bloom": 0.226,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "anemone"
+ },
+ {
+  "id": "1.1",
+  "kind": "buds",
+  "rect": [
+   2657,
+   1060,
+   394,
+   344
+  ],
+  "base": [
+   194.6,
+   327.4
+  ],
+  "angle": -1.559,
+  "reach": 326.1,
+  "bare": 37.9,
+  "bloom": 0.115,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "anemone"
+ },
+ {
+  "id": "1.1-m",
+  "kind": "buds",
+  "rect": [
+   2657,
+   1407,
+   394,
+   344
+  ],
+  "base": [
+   199.4,
+   327.4
+  ],
+  "angle": 4.7,
+  "reach": 326.1,
+  "bare": 37.9,
+  "bloom": 0.115,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "anemone"
+ },
+ {
+  "id": "1.2",
+  "kind": "buds",
+  "rect": [
+   1422,
+   1540,
+   388,
+   329
+  ],
+  "base": [
+   197.9,
+   311.7
+  ],
+  "angle": -1.591,
+  "reach": 309.9,
+  "bare": 46.8,
+  "bloom": 0.178,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "anemone"
+ },
+ {
+  "id": "3.0",
+  "kind": "buds",
+  "rect": [
+   616,
+   1597,
+   803,
+   416
+  ],
+  "base": [
+   782.9,
+   216.0
+  ],
+  "angle": -3.139,
+  "reach": 768.4,
+  "bare": 177.8,
+  "bloom": 0.15,
+  "size": 1.0,
+  "own_sheet": 3,
+  "flower": "anemone"
+ },
+ {
+  "id": "1.3",
+  "kind": "leaves",
+  "rect": [
+   2657,
+   1754,
+   372,
+   276
+  ],
+  "base": [
+   184.6,
+   263.1
+  ],
+  "angle": -1.545,
+  "reach": 251.7,
+  "bare": 45.5,
+  "bloom": 0.007,
+  "size": 1.0,
+  "own_sheet": 1,
+  "flower": "anemone"
+ }
+]

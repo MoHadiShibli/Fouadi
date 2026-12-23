@@ -1,0 +1,9 @@
+# For the secret search in .github/workflows/check.yml. It takes the names the app saves its settings
+# under for secrets, because their constants are called KEY. Only values made of «fouadi.» and plain
+# lower-case words pass, such as fouadi.mushaf-place.v1.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Names of the app's saved settings"
+regexes = ['''^fouadi(\.[a-z]+(-[a-z]+)*)+(\.v\d+)?$''']

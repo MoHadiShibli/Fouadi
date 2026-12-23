@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "referenceBundleId": "tarteel-quran-assets-a5284b17-wordcounts-v1",
+  "checksums": {
+    "reference.json": "633a164aab3584b773f1968c722adbad327359773bd49500d2e5deeebbebe11b",
+    "pages.json": "913449d6145d2500c5d9631dd4851fac154c3ddd395bf83cc444184c9ae09444",
+    "divisions.json": "6621b32e65241bcc8fbaf449cb4bce2a2037c9c2bff5018d93a18b4ca5b12fc1",
+    "quarters.json": "24d35017bf1a872a471726da0bd2fe6ce9d1d7b5bff8944b6c429731bb0ec6d5"
+  },
+  "checksumConvention": "SHA-256 of UTF-8 JSON.stringify(parsed file) without indentation.",
+  "totals": {
+    "surahs": 114,
+    "ayahs": 6236,
+    "words": 77800,
+    "pages": 604,
+    "juz": 30,
+    "hizb": 60,
+    "quarters": 240
+  },
+  "license": {
+    "id": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "notice": "assets/licenses/tanzil-metadata-upstream.txt"
+  },
+  "quranTextIncluded": false
+}

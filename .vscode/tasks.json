@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Fouadi: dev server (USB)",
+      "type": "shell",
+      "command": "adb reverse tcp:8081 tcp:8081; npx expo start",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Fouadi: build + install on phone",
+      "type": "shell",
+      "command": "npm run android",
+      "problemMatcher": []
+    },
+    {
+      "label": "Fouadi: check",
+      "type": "shell",
+      "command": "npm run check",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$tsc"]
+    }
+  ]
+}

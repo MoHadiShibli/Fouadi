@@ -1,0 +1,13 @@
+android
+ios
+.expo
+node_modules
+package-lock.json
+src/quran/data
+src/content/contentManifest.json
+scripts/content/sources.lock.json
+assets/heart
+src/content/licences.json
+scripts/fixtures
+.superpowers
+LICENSE.md

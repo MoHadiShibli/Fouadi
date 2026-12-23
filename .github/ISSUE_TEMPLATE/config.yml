@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: ثغرة أمنية / Security problem
+    url: https://github.com/MoHadiShibli/Fouadi/security/advisories/new
+    about: بلاغ خاص يصل إلى المطوّر وحده / A private report that only the maintainer sees

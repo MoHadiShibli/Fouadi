@@ -1,0 +1,56 @@
+name: خطأ / Bug
+description: شيء لا يعمل كما ينبغي / Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        هذه الصفحة يراها الجميع، فاحتفظ بنسخة سجلّك الاحتياطية لنفسك.
+
+        This page is public, so keep the backup of your log to yourself.
+  - type: textarea
+    id: what
+    attributes:
+      label: ماذا حدث؟
+      description: |
+        وماذا كنت تتوقّع؟ صورة الشاشة تفيد كثيرًا.
+
+        What happened, and what did you expect? A picture of the screen helps.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: كيف يتكرّر؟
+      description: |
+        ما فعلته قبل أن يحدث، خطوةً خطوة.
+
+        What you did before it happened, step by step.
+  - type: input
+    id: version
+    attributes:
+      label: إصدار فؤادي
+      description: |
+        تجده في آخر صفحة الإعدادات.
+
+        Fouadi's version, at the foot of Settings.
+      placeholder: 1.0.0-beta.1
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: هاتفك وإصدار أندرويد
+      description: Your phone, and its Android version
+      placeholder: Galaxy A54, Android 15
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: التفاصيل المنسوخة
+      description: |
+        إن ظهرت لك صفحة «تعذّر عرض هذه الصفحة»، فاضغط «انسخ التفاصيل» والصقها هنا.
+
+        If the app said "This page couldn't be shown", tap "Copy details" and paste them here.
+      render: text

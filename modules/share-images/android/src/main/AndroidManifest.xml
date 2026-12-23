@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application>
+    <!-- Lends the share sheet's apps the ayah's picture cards, written in the cache's share/ folder. -->
+    <provider
+      android:name=".ShareImagesFileProvider"
+      android:authorities="${applicationId}.shareimages"
+      android:exported="false"
+      android:grantUriPermissions="true">
+      <meta-data
+        android:name="android.support.FILE_PROVIDER_PATHS"
+        android:resource="@xml/share_images_paths" />
+    </provider>
+  </application>
+</manifest>
