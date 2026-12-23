@@ -29,7 +29,7 @@
 
 ### التنزيل
 
-الإصدار التجريبي الأول قريب في [صفحة الإصدارات](https://github.com/MoHadiShibli/Fouadi/releases). نزّل ملف `arm64-v8a`، فإن لم يعمل فملف `universal`. ويحتاج إلى أندرويد ٧ أو أحدث.
+نزّل فؤادي من [صفحته](https://fouadiapp.github.io). ويحتاج إلى أندرويد ٧ أو أحدث.
 
 ### سجلّك
 
@@ -59,9 +59,7 @@
 
 ### Download
 
-The first test release is coming to the
-[releases page](https://github.com/MoHadiShibli/Fouadi/releases). Get the `arm64-v8a` file or, if it does
-not work, the `universal` one. It needs Android 7 or later.
+Download Fouadi from [its page](https://fouadiapp.github.io). It needs Android 7 or later.
 
 ### Your log
 
