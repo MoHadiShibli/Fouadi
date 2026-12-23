@@ -9,6 +9,7 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import i18n from '@/i18n';
 import { syncReminder } from '@/features/reminders/reminders';
 import { RemindersSync } from '@/features/reminders/RemindersSync';
+import { FeedbackSync } from '@/features/settings/FeedbackSync';
 import { SettingsSync } from '@/features/settings/SettingsSync';
 import { StorageGate } from '@/features/startup/StorageGate';
 import { WidgetsSync } from '@/features/widgets/WidgetsSync';
@@ -91,6 +92,7 @@ export default function RootLayout() {
         <StorageGate>
           <RemindersSync />
           <SettingsSync />
+          <FeedbackSync />
           <WidgetsSync />
           <ReadingSittingClock />
           <Stack

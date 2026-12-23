@@ -89,3 +89,20 @@ two digits each for the minor version, the patch and the beta, with 99 for a fin
 Every build made without the key is another app, «فؤادي (تطوير)», with the ID
 `com.mohadishibli.fouadi.dev` and a history of its own. It installs beside the released app and never
 over it. History moves between the two through Settings → Backup.
+
+## The feedback inbox (once)
+
+What a learner sends from Settings → «أرسل ملاحظاتك» goes to a small Google Apps Script,
+[scripts/feedback/Code.gs](../scripts/feedback/Code.gs), which mails it to the support address. The
+script runs in that address's own account.
+
+1. In a window signed in to that account only (Apps Script does not support several at once), open
+   <https://script.google.com> and press New project. Replace what is in the editor with the file, and
+   save the project as "Fouadi feedback".
+2. Deploy → New deployment → the gear → Web app. Execute as: Me. Who has access: Anyone. Then Deploy,
+   and allow it to send email.
+3. Put the web app's address, which ends in `/exec`, in `src/state/feedback.ts`. Opened in a browser,
+   it answers `ok`.
+
+To change the script later, paste it again, then Deploy → Manage deployments → Edit → New version. The
+address stays the same, so versions already on phones keep working.

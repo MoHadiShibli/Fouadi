@@ -261,8 +261,9 @@ pattern rules in [patterns.md](patterns.md).
 - The crash screen reads «تعذّر عرض هذه الصفحة» / «سجلّك محفوظ. أعد المحاولة، أو انسخ التفاصيل
   لإرسالها.» with «أعد المحاولة» and «انسخ التفاصيل»; the details are the app and Android versions
   and the error, never the learner's history (28 Nov 2026).
-- Feedback needs no account: Settings → «أرسل ملاحظاتك» opens the learner's own mail app, with the
-  app version, phone model and Android version at the foot for them to read before sending
-  (23 Dec 2026).
+- Feedback needs no account and no mail app: Settings → «أرسل ملاحظاتك» opens a page with one kind to
+  tap (a problem, a content mistake, an idea), the note, and an email for whoever wants a reply. Only
+  the note is needed. Fouadi's version and the phone's model go with it, and the page says so. Sent
+  with no connection, it waits on the phone and goes by itself (23 Dec 2026).
 - What describes فؤادي names no platform, since iOS comes later; Android is named only where the
   reader needs it, as in the download's requirements (23 Dec 2026).

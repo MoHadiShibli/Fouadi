@@ -4,7 +4,7 @@ How the parts of فؤادي fit together. The rules for changing them are in [AG
 and why the app behaves as it does is in [decisions.md](decisions.md).
 
 There is no server and no account. Everything runs on the phone, and the network is used only to
-download what the learner asks for.
+download what the learner asks for and to send the feedback they write.
 
 ```mermaid
 flowchart TD
@@ -98,7 +98,10 @@ use the same sums as the screens.
 | Tafsirs, and their versions      | Itqan (cms.itqan.dev)   | the tafsirs page is opened, or one is downloaded      |
 | Recitations, and their list      | everyayah.com and Itqan | the reciters page is opened, or a passage is played   |
 
-The requests carry nothing about the learner.
+These requests carry nothing about the learner. One thing goes the other way: feedback, when the
+learner writes it and presses send (`src/state/feedback.ts`), with Fouadi's version, the phone's model
+and their email if they give it. It stays on the phone until the inbox has it
+([release.md](release.md#the-feedback-inbox-once)).
 
 ## The Android project
 
