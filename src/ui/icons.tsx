@@ -54,6 +54,7 @@ export type IconName =
   | 'covenant'
   | 'gauge'
   | 'sources'
+  | 'mail'
   | 'translation'
   | 'tafsir'
   | 'books'
@@ -228,6 +229,11 @@ const PATHS: Record<IconName, readonly Stroke[]> = {
     'M11 9h5',
     'M11 12h5',
     'M11 15h3',
+  ],
+  // An envelope: feedback, sent by email.
+  mail: [
+    'M5 5.5h14A1.5 1.5 0 0 1 20.5 7v10a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 17V7A1.5 1.5 0 0 1 5 5.5Z',
+    'M4.2 7.2 12 13l7.8-5.8',
   ],
   // Two speech bubbles: a translation.
   translation: [

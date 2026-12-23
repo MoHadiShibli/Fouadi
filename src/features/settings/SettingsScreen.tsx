@@ -7,7 +7,7 @@ import { reloadAppAsync } from 'expo';
 import Constants from 'expo-constants';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { StyleSheet, View } from 'react-native';
+import { Linking, Platform, StyleSheet, View } from 'react-native';
 
 import { appLanguage, formatAppNumber } from '@/i18n';
 import { setLanguage } from '@/i18n/language';
@@ -35,6 +35,8 @@ import { Text } from '@/ui/Text';
 import { useTheme } from '@/ui/theme';
 import { layout, space } from '@/ui/tokens';
 import { printName } from '@/features/mushaf/printName';
+
+import { feedbackMail, SUPPORT_ADDRESS } from './feedbackMail';
 
 // Isolated left to right: inside Arabic, «1.0.0-beta.1» would read «beta.1-1.0.0».
 const VERSION = `\u2066${Constants.expoConfig?.version ?? ''}\u2069`;
@@ -81,6 +83,24 @@ export function SettingsScreen() {
       notice(
         t('settings.backup'),
         invalid ? t('settings.importInvalid') : t('settings.importFailed'),
+      );
+    }
+  };
+
+  const sendFeedback = async () => {
+    const versions = [t('settings.version', { version: VERSION })];
+    if (Platform.OS === 'android') {
+      const { Model, Release } = Platform.constants;
+      versions.push(
+        t('settings.feedbackDevice', { model: `\u2066${Model}\u2069`, android: Release }),
+      );
+    }
+    try {
+      await Linking.openURL(feedbackMail(t('settings.feedbackSubject'), versions));
+    } catch {
+      notice(
+        t('settings.feedbackFailed'),
+        t('settings.feedbackAddress', { address: SUPPORT_ADDRESS }),
       );
     }
   };
@@ -274,6 +294,12 @@ export function SettingsScreen() {
             title={t('settings.sources')}
             chevron
             onPress={() => router.push('/settings/sources')}
+          />
+          <ListRow
+            icon={icon('mail')}
+            title={t('settings.feedback')}
+            end={<Icon name="external" color={colors.ink3} size={18} />}
+            onPress={() => void sendFeedback()}
           />
         </Group>
         <Text variant="caption" tone="ink3" style={styles.version}>

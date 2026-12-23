@@ -624,6 +624,11 @@ export const en: typeof ar = {
     renewPledge: 'Renew your intention',
     sources: 'Sources',
     version: 'Fouadi {{version}}',
+    feedback: 'Send feedback',
+    feedbackSubject: 'Fouadi feedback',
+    feedbackDevice: '{{model}}, Android {{android}}',
+    feedbackFailed: "Couldn't open email",
+    feedbackAddress: 'Send your feedback to {{address}}',
   },
   sources: {
     title: 'Sources',

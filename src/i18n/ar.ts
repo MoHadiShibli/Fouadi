@@ -622,6 +622,11 @@ export const ar = {
     renewPledge: 'تجديد النيّة',
     sources: 'المصادر',
     version: 'فؤادي {{version}}',
+    feedback: 'أرسل ملاحظاتك',
+    feedbackSubject: 'ملاحظة على فؤادي',
+    feedbackDevice: '{{model}}، أندرويد {{android}}',
+    feedbackFailed: 'تعذّر فتح البريد',
+    feedbackAddress: 'أرسل ملاحظاتك إلى {{address}}',
   },
   sources: {
     title: 'المصادر',
