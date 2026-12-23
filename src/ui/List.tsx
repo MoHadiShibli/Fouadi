@@ -118,7 +118,7 @@ export function ListRow({
             {title}
           </Text>
           {subtitle !== undefined && (
-            <Text variant="caption" tone="ink3">
+            <Text textBreakStrategy="balanced" variant="caption" tone="ink3">
               {subtitle}
             </Text>
           )}

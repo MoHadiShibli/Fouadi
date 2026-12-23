@@ -79,7 +79,12 @@ export function Callout({
       <View style={styles.calloutBody}>
         {title !== undefined && <Text variant="label">{title}</Text>}
         {typeof children === 'string' ? (
-          <Text variant="caption" tone="ink2" style={styles.calloutText}>
+          <Text
+            textBreakStrategy="balanced"
+            variant="caption"
+            tone="ink2"
+            style={styles.calloutText}
+          >
             {children}
           </Text>
         ) : (

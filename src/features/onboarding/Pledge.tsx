@@ -37,7 +37,7 @@ export function PledgeBody() {
         {LINES.map((key, index) => (
           <Animated.View key={key} entering={enter(index + 3)} style={styles.line}>
             <View style={[styles.mark, { backgroundColor: colors.brass }]} />
-            <Text variant="sheetTitle" style={styles.flex}>
+            <Text textBreakStrategy="balanced" variant="sheetTitle" style={styles.flex}>
               {t(`onboarding.${key}`)}
             </Text>
           </Animated.View>
@@ -53,7 +53,7 @@ export function PledgeAction({ onPledged }: { onPledged: () => void }) {
   const { t } = useTranslation();
   return (
     <View style={styles.action}>
-      <Text variant="caption" tone="ink3" style={styles.centered}>
+      <Text textBreakStrategy="balanced" variant="caption" tone="ink3" style={styles.centered}>
         {t('onboarding.pledgeHint')}
       </Text>
       <ThumbprintHold

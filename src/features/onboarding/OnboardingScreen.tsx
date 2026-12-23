@@ -360,7 +360,7 @@ function Welcome() {
         <Text variant="display" style={styles.centerText}>
           {t('onboarding.welcomeTitle')}
         </Text>
-        <Text variant="body" tone="ink2" style={styles.centerText}>
+        <Text textBreakStrategy="balanced" variant="body" tone="ink2" style={styles.centerText}>
           {t('onboarding.welcomeBody')}
         </Text>
       </Animated.View>
@@ -376,7 +376,9 @@ function Pledge() {
   const { t } = useTranslation();
   return (
     <>
-      <Text variant="title">{t('onboarding.pledgeTitle')}</Text>
+      <Text textBreakStrategy="balanced" variant="title">
+        {t('onboarding.pledgeTitle')}
+      </Text>
       <PledgeBody />
     </>
   );
@@ -387,7 +389,9 @@ function DailyReview() {
   const { colors } = useTheme();
   return (
     <>
-      <Text variant="title">{t('onboarding.honestyTitle')}</Text>
+      <Text textBreakStrategy="balanced" variant="title">
+        {t('onboarding.honestyTitle')}
+      </Text>
       <View style={styles.grow} />
       <View style={styles.stages}>
         {DAILY.map((key, index) => (
@@ -408,7 +412,9 @@ function DailyReview() {
               )}
             </View>
             <View style={styles.stageText}>
-              <Text variant="sheetTitle">{t(`onboarding.${key}`)}</Text>
+              <Text textBreakStrategy="balanced" variant="sheetTitle">
+                {t(`onboarding.${key}`)}
+              </Text>
             </View>
           </Animated.View>
         ))}
@@ -426,8 +432,10 @@ function Portion() {
   const { portion } = usePreferences();
   return (
     <>
-      <Text variant="title">{t('onboarding.portionTitle')}</Text>
-      <Text variant="body" tone="ink2">
+      <Text textBreakStrategy="balanced" variant="title">
+        {t('onboarding.portionTitle')}
+      </Text>
+      <Text textBreakStrategy="balanced" variant="body" tone="ink2">
         {t('onboarding.portionBody')}
       </Text>
       <View style={styles.grow} />
@@ -445,8 +453,10 @@ function Reminders() {
   const { t } = useTranslation();
   return (
     <>
-      <Text variant="title">{t('onboarding.remindersTitle')}</Text>
-      <Text variant="body" tone="ink2">
+      <Text textBreakStrategy="balanced" variant="title">
+        {t('onboarding.remindersTitle')}
+      </Text>
+      <Text textBreakStrategy="balanced" variant="body" tone="ink2">
         {t('onboarding.remindersBody')}
       </Text>
       {(

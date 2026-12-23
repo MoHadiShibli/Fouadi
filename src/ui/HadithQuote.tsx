@@ -32,11 +32,11 @@ export function HadithQuote({ hadith }: { hadith: Hadith }) {
       <Text variant="label" tone="ink2" style={styles.centered}>
         {honorificRuns(withHonorifics(lead))}
       </Text>
-      <Text style={[styles.words, { color: colors.ink }]}>
+      <Text textBreakStrategy="balanced" style={[styles.words, { color: colors.ink }]}>
         {RTL_START}«{honorificRuns(hadith.text)}»{RTL_END}
       </Text>
       {appLanguage() === 'en' && (
-        <Text variant="body" tone="ink2" style={styles.centered}>
+        <Text textBreakStrategy="balanced" variant="body" tone="ink2" style={styles.centered}>
           {honorificRuns(hadith.meaning)}
         </Text>
       )}
