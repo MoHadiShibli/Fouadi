@@ -1,13 +1,20 @@
 @font-face {
-  font-family: Naskh;
-  src: url(naskh-arabic.woff2) format('woff2');
-  font-weight: 400 700;
+  font-family: Arabic;
+  src: url(plex-arabic-400.woff2) format('woff2');
+  font-weight: 400;
   font-display: swap;
   unicode-range: U+0600-06FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
 }
 @font-face {
-  font-family: Naskh;
-  src: url(naskh-latin.woff2) format('woff2');
+  font-family: Arabic;
+  src: url(plex-arabic-700.woff2) format('woff2');
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: Latin;
+  src: url(domine-latin.woff2) format('woff2');
   font-weight: 400 700;
   font-display: swap;
   unicode-range: U+0000-00FF, U+2000-200B, U+2010-206F;
@@ -19,6 +26,14 @@
   --ink2: #d6c4b0;
   --brass: #d9b168;
   color-scheme: dark;
+
+  /* The pattern: one repeat of it, how far it shows from each corner, and how it fades on the way. */
+  --repeat: 351px 483px;
+  --start: 640px;
+  --end: 400px;
+  --fade:
+    rgb(0 0 0 / 0.5), rgb(0 0 0 / 0.34) 25%, rgb(0 0 0 / 0.2) 50%, rgb(0 0 0 / 0.08) 75%,
+    transparent;
 }
 
 * {
@@ -26,19 +41,23 @@
   margin: 0;
 }
 
-/* The app's own page pattern: the Damascene door in the top corner across from the words. */
+/* The app's own page pattern, the Damascene door: one repeat of it tiled over the page, showing in
+   the top corner across from the words and in the corner diagonally opposite. */
 body::before,
 body::after {
   content: '';
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: url(pattern.webp) top right / 640px no-repeat;
+  background: url(pattern.webp) top right / var(--repeat);
+  mask-image:
+    radial-gradient(circle var(--start) at top right, var(--fade)),
+    radial-gradient(circle var(--end) at bottom left, var(--fade));
 }
 
-/* Its lines, running on over the whole page and fading to nothing at the far corner. */
+/* Its lines, on the same repeat, over the whole page and fading to nothing at that far corner. */
 body::after {
-  background: url(lines.svg) top right / 1600px no-repeat;
+  background-image: url(lines.svg);
   opacity: 0.16;
   mask-image: radial-gradient(
     farthest-corner at top right,
@@ -53,18 +72,24 @@ body::after {
   transform: scaleX(-1);
 }
 
+/* On both, so that the body itself cuts what hangs over the sides, and phones keep the page's width. */
+html,
+body {
+  overflow-x: clip;
+}
+
 body {
   position: relative;
   isolation: isolate;
-  overflow-x: clip;
   min-height: 100svh;
   display: flex;
   flex-direction: column;
-  padding: 16px 24px 40px;
+  padding: 16px 24px 224px;
   background: var(--ground);
   color: var(--ink);
   font:
-    400 1.1875rem/1.8 Naskh,
+    400 1.1875rem/1.8 Arabic,
+    Latin,
     serif;
 }
 
@@ -86,9 +111,31 @@ a {
 main {
   width: 100%;
   max-width: 1040px;
-  margin: auto;
+  margin-inline: auto;
+}
+
+h2 {
+  font-size: 2.125rem;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+
+/* A title drawn in the app's own typeface; its pieces wrap as words do. */
+h2 img {
+  height: 1.765em;
+  width: auto;
+  margin-block: -0.1325em;
+  vertical-align: top;
+}
+
+.top,
+.part,
+.end {
   display: grid;
   justify-items: center;
+}
+
+.top {
   gap: 8px;
 }
 
@@ -210,16 +257,9 @@ main {
   color: var(--ink2);
 }
 
-.get {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 0.75rem 1.25rem;
-  margin-top: 1.5rem;
-}
-
 .download {
+  display: inline-block;
+  margin-top: 1.5rem;
   padding: 0.4rem 1.6rem 0.55rem;
   border-radius: 8px;
   background: var(--brass);
@@ -229,19 +269,39 @@ main {
   transition: background-color 150ms;
 }
 
+/* Latin letters stand higher on their line than Arabic ones. */
+:lang(en) .download {
+  padding-block: 0.5625rem 0.3875rem;
+}
+
 .download:hover {
   background: #ecca88;
 }
 
 .needs {
+  margin-top: 0.75rem;
   font-size: 1.0625rem;
   color: var(--ink2);
 }
 
-ol {
-  margin-top: 2rem;
-  padding-inline-start: 1.75rem;
+/* The steps fold away under the button until it is pressed. */
+details {
+  width: 100%;
+  max-width: 25rem;
+  margin-top: 0.75rem;
   text-align: start;
+}
+
+summary {
+  width: fit-content;
+  margin-inline: auto;
+  color: var(--brass);
+  cursor: pointer;
+}
+
+ol {
+  margin-top: 1rem;
+  padding-inline-start: 1.75rem;
 }
 
 :lang(ar) ol {
@@ -258,8 +318,8 @@ li::marker {
   font-weight: 700;
 }
 
-.after {
-  margin-top: 1.5rem;
+details p {
+  margin-top: 1rem;
   color: var(--ink2);
 }
 
@@ -268,19 +328,120 @@ li {
   text-wrap: balance;
 }
 
+/* A screen of the app beside its line; on a phone, under it. */
+.part {
+  gap: 2rem;
+  margin-top: 6rem;
+  text-align: center;
+}
+
+.part div {
+  max-width: 27rem;
+}
+
+.part p {
+  margin-top: 0.5rem;
+  font-size: 1.25rem;
+  color: var(--ink2);
+}
+
+.screen {
+  width: min(100%, 20rem);
+  height: auto;
+  /* Room under the app's bar, so that the round corners cut nothing of it. */
+  padding: 7px 7px 20px;
+  border: 1px solid rgb(217 177 104 / 0.4);
+  border-radius: 2rem;
+  background: #0f0906;
+  box-shadow: 0 0 8rem rgb(217 177 104 / 0.16);
+}
+
+.end {
+  margin-top: 8rem;
+  text-align: center;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 2rem;
+  margin-top: 6rem;
+}
+
+/* The privacy and sources pages: the pattern keeps to its corner, off the words. */
+.reading {
+  padding-bottom: 48px;
+}
+
+.reading::before {
+  mask-image: radial-gradient(circle calc(var(--start) / 2) at top right, var(--fade));
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  width: 100%;
+  max-width: 1040px;
+  margin-inline: auto;
+}
+
+header img {
+  display: block;
+  height: 3rem;
+  width: auto;
+}
+
+.text {
+  margin-top: 2rem;
+}
+
+.text > * {
+  max-width: 38rem;
+}
+
+.text h1 {
+  font-size: 2.125rem;
+  line-height: 1.5;
+}
+
+.text h2 {
+  margin-top: 2.25rem;
+  font-size: 1.5rem;
+}
+
+.text h3 {
+  margin-top: 1.25rem;
+  font-size: 1.1875rem;
+}
+
+.text p {
+  color: var(--ink2);
+  text-wrap: pretty;
+}
+
+.text .signed {
+  margin-top: 2.25rem;
+}
+
 @media (min-width: 860px) {
-  body::before {
-    background-size: 1024px;
+  :root {
+    --repeat: 562px 773px;
+    --start: 1024px;
+    --end: 1024px;
   }
 
-  body::after {
-    background-size: 2560px;
+  body {
+    padding-bottom: 48px;
   }
 
-  main {
+  /* From the top down, never centred: the button stays where it is when the steps open under it. */
+  .top {
     grid-template-columns: 25rem 1fr;
-    align-items: center;
+    align-items: start;
     gap: 64px;
+    padding-top: max(0px, 50svh - 23rem);
   }
 
   .heart {
@@ -289,6 +450,7 @@ li {
   }
 
   .words {
+    padding-top: 8rem;
     text-align: start;
   }
 
@@ -296,7 +458,46 @@ li {
     margin-inline: 0;
   }
 
-  .get {
+  .words summary {
+    margin-inline: 0;
+  }
+
+  /* The screens take turns at the sides, each starting before the last has ended. */
+  .part {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+    text-align: start;
+  }
+
+  .part div {
+    justify-self: start;
+  }
+
+  .part + .part {
+    margin-top: -6rem;
+  }
+
+  .part:nth-of-type(even) .screen {
+    order: -1;
+  }
+
+  /* The end's words on the side the door leaves free. */
+  .end {
+    justify-items: start;
+    margin-inline-start: calc(50% + 32px);
+    text-align: start;
+  }
+
+  .end summary {
+    margin-inline: 0;
+  }
+
+  footer {
     justify-content: flex-start;
+    width: 100%;
+    max-width: 1040px;
+    margin-inline: auto;
+    padding-inline-start: calc(520px + 32px);
   }
 }
