@@ -1,0 +1,302 @@
+@font-face {
+  font-family: Naskh;
+  src: url(naskh-arabic.woff2) format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: Naskh;
+  src: url(naskh-latin.woff2) format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+2000-200B, U+2010-206F;
+}
+
+:root {
+  --ground: #1a110b;
+  --ink: #f5ecdf;
+  --ink2: #d6c4b0;
+  --brass: #d9b168;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+/* The app's own page pattern: the Damascene door in the top corner across from the words. */
+body::before,
+body::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url(pattern.webp) top right / 640px no-repeat;
+}
+
+/* Its lines, running on over the whole page and fading to nothing at the far corner. */
+body::after {
+  background: url(lines.svg) top right / 1600px no-repeat;
+  opacity: 0.16;
+  mask-image: radial-gradient(
+    farthest-corner at top right,
+    #000,
+    rgb(0 0 0 / 0.6) 65%,
+    transparent
+  );
+}
+
+:lang(ar) > body::before,
+:lang(ar) > body::after {
+  transform: scaleX(-1);
+}
+
+body {
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 24px 40px;
+  background: var(--ground);
+  color: var(--ink);
+  font:
+    400 1.1875rem/1.8 Naskh,
+    serif;
+}
+
+a {
+  color: var(--brass);
+  text-underline-offset: 0.3em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+}
+
+.language {
+  align-self: flex-start;
+  padding: 8px 0;
+}
+
+main {
+  width: 100%;
+  max-width: 1040px;
+  margin: auto;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+}
+
+.heart {
+  position: relative;
+  width: min(100%, 26rem, 46svh);
+  border-radius: 50%; /* the pointer meets the heart, not the corners of its box */
+}
+
+/* Under the pointer the heart rises a little and beats, and the light behind it grows. The picture
+   and its pieces move, never .heart itself: that would cut the picture off from the pattern. */
+.heart::before {
+  content: '';
+  position: absolute;
+  inset: -12%;
+  background: radial-gradient(closest-side, rgb(217 177 104 / 0.26), transparent);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 900ms ease-out;
+}
+
+.heart:hover::before {
+  opacity: 1;
+}
+
+.heart img,
+.heart svg {
+  pointer-events: none;
+  transition: scale 500ms ease-out;
+}
+
+.heart:hover :is(img, svg) {
+  scale: 1.03;
+  animation: beat 1.5s 300ms ease-in-out infinite;
+}
+
+@keyframes beat {
+  0%,
+  45%,
+  100% {
+    transform: none;
+  }
+  12% {
+    transform: scale(1.022);
+  }
+  22% {
+    transform: scale(1.004);
+  }
+  32% {
+    transform: scale(1.014);
+  }
+}
+
+/* A tap leaves the heart hovered until the next one: two beats, then rest. */
+@media (hover: none) {
+  .heart:hover :is(img, svg) {
+    animation-iteration-count: 2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heart:hover :is(img, svg) {
+    scale: none;
+    animation: none;
+  }
+}
+
+/* The picture's dark ground gives way to the pattern behind it; its glow ends softly. */
+.heart img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: lighten;
+  mask-image: linear-gradient(#000 93%, transparent);
+}
+
+/* A surah lights up in brass at once and fades slowly, so a moving pointer leaves a trail. */
+.heart svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: multiply;
+}
+
+.heart path {
+  fill: var(--brass);
+  fill-opacity: 0;
+  pointer-events: all;
+  transition: fill-opacity 1.4s ease-out;
+}
+
+.heart path:hover {
+  fill-opacity: 1;
+  transition-duration: 80ms;
+}
+
+.words {
+  width: 100%;
+  max-width: 25rem;
+  text-align: center;
+}
+
+.name {
+  display: block;
+  height: 5.5rem;
+  width: auto;
+  margin: 0 auto 0.75rem;
+}
+
+/* Both names on one line, within a narrow phone. */
+:lang(en) .name {
+  width: 100%;
+  height: auto;
+}
+
+.lead {
+  font-size: 1.375rem;
+  color: var(--ink2);
+}
+
+.get {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.download {
+  padding: 0.4rem 1.6rem 0.55rem;
+  border-radius: 8px;
+  background: var(--brass);
+  color: var(--ground);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 150ms;
+}
+
+.download:hover {
+  background: #ecca88;
+}
+
+.needs {
+  font-size: 1.0625rem;
+  color: var(--ink2);
+}
+
+ol {
+  margin-top: 2rem;
+  padding-inline-start: 1.75rem;
+  text-align: start;
+}
+
+:lang(ar) ol {
+  list-style: arabic-indic;
+}
+
+li {
+  padding-inline-start: 0.35rem;
+  margin-bottom: 0.5rem;
+}
+
+li::marker {
+  color: var(--brass);
+  font-weight: 700;
+}
+
+.after {
+  margin-top: 1.5rem;
+  color: var(--ink2);
+}
+
+p,
+li {
+  text-wrap: balance;
+}
+
+@media (min-width: 860px) {
+  body::before {
+    background-size: 1024px;
+  }
+
+  body::after {
+    background-size: 2560px;
+  }
+
+  main {
+    grid-template-columns: 25rem 1fr;
+    align-items: center;
+    gap: 64px;
+  }
+
+  .heart {
+    order: 2;
+    width: 100%;
+  }
+
+  .words {
+    text-align: start;
+  }
+
+  .name {
+    margin-inline: 0;
+  }
+
+  .get {
+    justify-content: flex-start;
+  }
+}

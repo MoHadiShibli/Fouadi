@@ -43,6 +43,9 @@ installed from GitHub and one from Play update each other.
    makes a draft on GitHub, which nobody else sees.
 8. **Publish.** Read the draft on GitHub and press Publish. Then `git fetch --tags`,
    so the next build knows this version is taken.
+9. **Download page.** Put the new version in the two download links of `site/index.html` and of
+   `site/en/index.html`, and copy `site/` to the repository `FouadiApp/fouadiapp.github.io`, which
+   serves it at https://fouadiapp.github.io.
 
 A published version is never replaced. A mistake is fixed by the next version.
 
