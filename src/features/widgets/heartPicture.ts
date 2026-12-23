@@ -14,7 +14,7 @@ import {
   type SkPicture,
 } from '@shopify/react-native-skia';
 
-import { CROWN_ROOM, CROWN_VIEWBOX, crown, type Flower } from '@/features/heart/crown';
+import { CROWN_FRAME, CROWN_ROOM, crown, type Flower } from '@/features/heart/crown';
 import { cardOf } from '@/features/heart/crownImage';
 import { CARD_SCALE, FLOWERS } from '@/features/heart/flowers';
 import type { FlowerStyle } from '@/features/heart/flowerData';
@@ -64,7 +64,7 @@ function paintCrown(canvas: SkCanvas, image: SkImage, flower: Flower, share: num
 
 /** The box the heart is drawn in: with its crown's room above when it wears one. */
 export function heartViewBox(style: WidgetData['preferences']['heartStyle']): ViewBox {
-  return style === 'plain' ? HEART_VIEWBOX : CROWN_VIEWBOX;
+  return style === 'plain' ? HEART_VIEWBOX : CROWN_FRAME;
 }
 
 /** The heart's scene in one look, ready to paint as many windows of it as the widget needs. */

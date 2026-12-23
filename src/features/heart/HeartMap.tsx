@@ -79,7 +79,7 @@ import { measureNames, useHeartFont } from './heartText';
 import type { SurahRow } from './heartData';
 import { layoutNames, type RegionFits } from './labelLayout';
 import { memorizedShare } from './heartData';
-import { CROWN_ROOM, CROWN_VIEWBOX, crown, crownCounts } from './crown';
+import { CROWN_FRAME, CROWN_ROOM, CROWN_VIEWBOX, crown, crownCounts } from './crown';
 import { useCrownImage } from './crownImage';
 import { HeartShade } from './HeartShade';
 import { FLOWERS } from './flowers';
@@ -240,6 +240,8 @@ export function HeartMap({
   // Wearing the jasmine, the heart is framed with room above it for the crown.
   const flower = heartStyle === 'plain' ? null : FLOWERS[heartStyle];
   const VB = flower ? CROWN_VIEWBOX : HEART_VIEWBOX;
+  // VB places the heart; what is drawn reaches past it.
+  const DRAWN = flower ? CROWN_FRAME : HEART_VIEWBOX;
   // What the heart shows, kept the same object while nothing on it changes: the rows are worked
   // out again every minute, and each new object re-recorded the whole drawing, names and all.
   const signature = rows.map((row) => `${row.visual}${Math.round(row.coverage * 1000)}`).join(' ');
@@ -719,10 +721,10 @@ export function HeartMap({
   // it: drawn over it, they stay their width on screen as it is zoomed.
   const resolution = Math.min(
     2 * overviewScale(size, VB) * PixelRatio.get(),
-    SNAPSHOT_MAX_PX / Math.max(VB.width, VB.height),
+    SNAPSHOT_MAX_PX / Math.max(DRAWN.width, DRAWN.height),
   );
   const snapshotInput = {
-    viewBox: VB,
+    viewBox: DRAWN,
     resolution,
     crown:
       ornament && crownImage
@@ -788,10 +790,10 @@ export function HeartMap({
       {moving && snapshotReady ? (
         <Image
           image={snapshotReady}
-          x={VB.x}
-          y={VB.y}
-          width={VB.width}
-          height={VB.height}
+          x={DRAWN.x}
+          y={DRAWN.y}
+          width={DRAWN.width}
+          height={DRAWN.height}
           fit="fill"
           sampling={JASMINE_SAMPLING}
         />
@@ -813,10 +815,10 @@ export function HeartMap({
                 />
                 {sweeping && (
                   <Rect
-                    x={VB.x}
-                    y={VB.y}
-                    width={VB.width}
-                    height={VB.height}
+                    x={DRAWN.x}
+                    y={DRAWN.y}
+                    width={DRAWN.width}
+                    height={DRAWN.height}
                     blendMode="srcATop"
                     opacity={FLOWER_LIGHT}
                   >

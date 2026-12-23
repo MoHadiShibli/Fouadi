@@ -94,6 +94,18 @@ export const CROWN_VIEWBOX = {
   height: HEART_VIEWBOX.height + 185,
 } as const;
 
+/**
+ * Where a crowned heart is drawn: CROWN_VIEWBOX, which places and sizes it, with room round it for
+ * the outermost flowers, which reach up to 40 beyond (the rose at the top).
+ */
+export const CROWN_MARGIN = 50;
+export const CROWN_FRAME = {
+  x: CROWN_VIEWBOX.x - CROWN_MARGIN,
+  y: CROWN_VIEWBOX.y - CROWN_MARGIN,
+  width: CROWN_VIEWBOX.width + 2 * CROWN_MARGIN,
+  height: CROWN_VIEWBOX.height + 2 * CROWN_MARGIN,
+} as const;
+
 /** A piece planted with its base at (x, y), grown along `toward`, reaching `reach`. */
 function plant(
   pieces: readonly FlowerPiece[],

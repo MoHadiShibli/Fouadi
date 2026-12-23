@@ -29,7 +29,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { PledgeAction, PledgeBody } from './Pledge';
 
 import { DeclareScreen } from '@/features/declare/DeclareScreen';
-import { CROWN_VIEWBOX } from '@/features/heart/crown';
+import { CROWN_FRAME } from '@/features/heart/crown';
 import { BLOOM_END, CrownBloom } from '@/features/heart/CrownBloom';
 import { useCardImage } from '@/features/heart/crownImage';
 import { CARD_SCALE } from '@/features/heart/flowers';
@@ -322,18 +322,18 @@ function WelcomeHeart({ size }: { size: number }) {
             style={[
               styles.crown,
               {
-                left: (CROWN_VIEWBOX.x - HEART_VIEWBOX.x) * k,
-                top: (CROWN_VIEWBOX.y - HEART_VIEWBOX.y) * k,
-                width: CROWN_VIEWBOX.width * k,
-                height: CROWN_VIEWBOX.height * k,
+                left: (CROWN_FRAME.x - HEART_VIEWBOX.x) * k,
+                top: (CROWN_FRAME.y - HEART_VIEWBOX.y) * k,
+                width: CROWN_FRAME.width * k,
+                height: CROWN_FRAME.height * k,
               },
             ]}
           >
             <Group
               transform={[
                 { scale: k },
-                { translateX: -CROWN_VIEWBOX.x },
-                { translateY: -CROWN_VIEWBOX.y },
+                { translateX: -CROWN_FRAME.x },
+                { translateY: -CROWN_FRAME.y },
               ]}
             >
               <Group clip={HEART_CLIP} invertClip>

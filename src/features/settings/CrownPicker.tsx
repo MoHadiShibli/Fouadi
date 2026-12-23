@@ -17,7 +17,7 @@ import {
   withTiming,
 } from 'react-native-reanimated';
 
-import { CROWN_VIEWBOX as VB } from '@/features/heart/crown';
+import { CROWN_FRAME, CROWN_MARGIN, CROWN_VIEWBOX as VB } from '@/features/heart/crown';
 import { BLOOM_END, CrownBloom } from '@/features/heart/CrownBloom';
 import { useCardImage, usePreloadedCards } from '@/features/heart/crownImage';
 import type { FlowerStyle } from '@/features/heart/flowerData';
@@ -187,7 +187,7 @@ function CrownCard({
   const inner = width - 2 * space.sm;
   const scale = inner / VB.width;
   const transform = useMemo(
-    () => [{ scale }, { translateX: -VB.x }, { translateY: -VB.y }],
+    () => [{ scale }, { translateX: -CROWN_FRAME.x }, { translateY: -CROWN_FRAME.y }],
     [scale],
   );
   const name = t(`settings.heartStyles.${style}`);
@@ -209,7 +209,14 @@ function CrownCard({
         ]}
       >
         {/* The drawing is never mirrored. */}
-        <Canvas style={{ width: inner, height: Math.round(VB.height * scale), direction: 'ltr' }}>
+        <Canvas
+          style={{
+            width: CROWN_FRAME.width * scale,
+            height: CROWN_FRAME.height * scale,
+            margin: -CROWN_MARGIN * scale,
+            direction: 'ltr',
+          }}
+        >
           <Group transform={transform}>
             {flower && <GrowingCrown style={flower} />}
             {flower && !lite && <HeartShade />}
