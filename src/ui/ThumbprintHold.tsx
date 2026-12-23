@@ -1,9 +1,9 @@
 // Press and hold to commit, as a thumbprint (docs/decisions.md#screens, the pledge): the finger is
 // placed on a print (ui/thumbprint) whose ridges fill, from the core out, while it stays, a light
 // growing behind it; the ring round the print closes as the hold completes. Letting go early drains
-// it. Once complete, the
-// step is taken as the finger lifts (so the next screen never receives the end of this
-// touch). Screen readers get a plain activation instead of the hold.
+// it. The step
+// is taken the moment the hold completes, the finger still down: a button on the next screen acts
+// only on a touch that began on it. Screen readers get a plain activation instead of the hold.
 
 import { useRef, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
@@ -88,6 +88,7 @@ export function ThumbprintHold({
   const reached = () => {
     setHeld(true);
     haptic.success();
+    complete();
   };
   const complete = () => {
     if (done.current) return;
@@ -127,8 +128,7 @@ export function ThumbprintHold({
           );
         }}
         onPressOut={() => {
-          if (progress.get() >= 1) complete();
-          else progress.set(withTiming(0, timing.base));
+          if (progress.get() < 1) progress.set(withTiming(0, timing.base));
         }}
         hitSlop={12}
         style={styles.print}
