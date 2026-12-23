@@ -58,7 +58,7 @@ body::after {
 /* Its lines, on the same repeat, over the whole page and fading to nothing at that far corner. */
 body::after {
   background-image: url(lines.svg);
-  opacity: 0.16;
+  opacity: 0.1;
   mask-image: radial-gradient(
     farthest-corner at top right,
     #000,
